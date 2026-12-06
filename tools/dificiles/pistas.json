@@ -1,0 +1,4800 @@
+{
+ "DOMINIO": {
+  "c": "Nota, prenda corta y nada: territorio bajo control",
+  "d": "territorio bajo control",
+  "w": "DO+MINI+O",
+  "g": [
+   [
+    "Nota",
+    "DO"
+   ],
+   [
+    "prenda corta",
+    "MINI"
+   ],
+   [
+    "nada",
+    "O"
+   ]
+  ],
+  "t": "charada",
+  "x": "«territorio bajo control» es la definición. Nota = DO, prenda corta = MINI, nada = O (cero): DO + MINI + O = DOMINIO."
+ },
+ "NOTABLE": {
+  "c": "Sobresaliente: ten bola que rueda",
+  "d": "Sobresaliente",
+  "w": "ANA(TEN+BOLA)",
+  "g": [
+   [
+    "ten",
+    "TEN"
+   ],
+   [
+    "bola",
+    "BOLA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Sobresaliente» es la definición. Las letras de TEN + BOLA, «que rueda» (revueltas), dan NOTABLE."
+ },
+ "ZUMO": {
+  "c": "Zeta, mu que regresa y cero: lo que sale al exprimir",
+  "d": "lo que sale al exprimir",
+  "w": "Z+REV(MU)+O",
+  "g": [
+   [
+    "Zeta",
+    "Z"
+   ],
+   [
+    "mu",
+    "MU"
+   ],
+   [
+    "cero",
+    "O"
+   ]
+  ],
+  "t": "charada",
+  "x": "«lo que sale al exprimir» es la definición. Zeta = Z, la letra griega MU «que regresa» = UM, cero = O: Z + UM + O = ZUMO."
+ },
+ "IZQUIERDA": {
+  "c": "Quizá diré, enloquecido, el lado del corazón",
+  "d": "el lado del corazón",
+  "w": "ANA(QUIZA+DIRE)",
+  "g": [
+   [
+    "Quizá",
+    "QUIZA"
+   ],
+   [
+    "diré",
+    "DIRE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«el lado del corazón» es la definición. Las letras de QUIZÁ + DIRÉ, «enloquecido», dan IZQUIERDA."
+ },
+ "FINCA": {
+  "c": "Término con calcio: propiedad rústica",
+  "d": "propiedad rústica",
+  "w": "FIN+CA",
+  "g": [
+   [
+    "Término",
+    "FIN"
+   ],
+   [
+    "calcio",
+    "CA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«propiedad rústica» es la definición. Término = FIN; calcio = CA (su símbolo químico): FIN + CA = FINCA."
+ },
+ "SABER": {
+  "c": "Conocer lo que esconde una casa bermeja",
+  "d": "Conocer",
+  "w": "HID(casa bermeja)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Conocer» es la definición. «lo que esconde» avisa de una palabra escondida: caSA BERmeja → SABER."
+ },
+ "RIESGO": {
+  "c": "Peligro de que Sergio pierda los papeles",
+  "d": "Peligro",
+  "w": "ANA(SERGIO)",
+  "g": [
+   [
+    "Sergio",
+    "SERGIO"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Peligro» es la definición. SERGIO «pierde los papeles» (se desordena) y da RIESGO."
+ },
+ "MONO": {
+  "c": "Gracioso traje de faena",
+  "d": "Gracioso",
+  "w": "MONO",
+  "g": [
+   [
+    "traje de faena",
+    "MONO"
+   ]
+  ],
+  "t": "doble",
+  "x": "Doble definición: «Gracioso» (qué mono) y «traje de faena» (un mono de trabajo) → MONO."
+ },
+ "ESTANTE": {
+  "c": "Se hallan con telurio: anaquel",
+  "d": "anaquel",
+  "w": "ESTAN+TE",
+  "g": [
+   [
+    "Se hallan",
+    "ESTAN"
+   ],
+   [
+    "telurio",
+    "TE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«anaquel» es la definición. Se hallan = ESTÁN, telurio = TE (símbolo químico): ESTÁN + TE = ESTANTE."
+ },
+ "FURIA": {
+  "c": "Cólera de una fría que guarda uranio",
+  "d": "Cólera",
+  "w": "IN(FRIA,U)",
+  "g": [
+   [
+    "fría",
+    "FRIA"
+   ],
+   [
+    "uranio",
+    "U"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Cólera» es la definición. FRÍA «guarda» U (uranio): F(U)RIA = FURIA."
+ },
+ "CELESTE": {
+  "c": "Cerio, cincuenta y oriente: como el cielo",
+  "d": "como el cielo",
+  "w": "CE+L+ESTE",
+  "g": [
+   [
+    "Cerio",
+    "CE"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ],
+   [
+    "oriente",
+    "ESTE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«como el cielo» es la definición. Cerio = CE (símbolo químico), cincuenta = L (romano), oriente = ESTE: CE + L + ESTE = CELESTE."
+ },
+ "INTIMO": {
+  "c": "Muy personal, lo que lleva un barco sin timonel",
+  "d": "Muy personal",
+  "w": "HID(sin timonel)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Muy personal» es la definición. «lo que lleva» avisa de una palabra escondida: sIN TIMOnel → ÍNTIMO. El «sin» no resta nada: es parte del escondite."
+ },
+ "VARIAR": {
+  "c": "Cinco y pieza de ópera con rey: cambiar",
+  "d": "cambiar",
+  "w": "V+ARIA+R",
+  "g": [
+   [
+    "Cinco",
+    "V"
+   ],
+   [
+    "pieza de ópera",
+    "ARIA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«cambiar» es la definición. Cinco = V (romano), pieza de ópera = ARIA, rey = R (ajedrez): V + ARIA + R = VARIAR."
+ },
+ "VENTA": {
+  "c": "Transacción: ventana que pierde el sodio",
+  "d": "Transacción",
+  "w": "DEL(VENTANA,NA)",
+  "g": [
+   [
+    "ventana",
+    "VENTANA"
+   ],
+   [
+    "sodio",
+    "NA"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Transacción» es la definición. VENTANA pierde NA (sodio): VENTA."
+ },
+ "OSCURIDAD": {
+  "c": "Tiniebla: disco que dura, girando",
+  "d": "Tiniebla",
+  "w": "ANA(DISCO+DURA)",
+  "g": [
+   [
+    "disco",
+    "DISCO"
+   ],
+   [
+    "dura",
+    "DURA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Tiniebla» es la definición. Las letras de DISCO + DURA, «girando», dan OSCURIDAD."
+ },
+ "HORNO": {
+  "c": "Donde se hace el pan, empezando por harina, orégano, romero, nueces, olivas",
+  "d": "Donde se hace el pan",
+  "w": "INI(harina orégano romero nueces olivas)",
+  "g": [],
+  "t": "iniciales",
+  "x": "«Donde se hace el pan» es la definición. «empezando por» pide las iniciales: Harina, Orégano, Romero, Nueces, Olivas → HORNO."
+ },
+ "PICO": {
+  "c": "Cumbre de lo típico sin titanio",
+  "d": "Cumbre",
+  "w": "DEL(TIPICO,TI)",
+  "g": [
+   [
+    "típico",
+    "TIPICO"
+   ],
+   [
+    "titanio",
+    "TI"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Cumbre» es la definición. TÍPICO sin TI (titanio) = PICO."
+ },
+ "RECTO": {
+  "c": "Derecho, desafío que encierra cien",
+  "d": "Derecho",
+  "w": "IN(RETO,C)",
+  "g": [
+   [
+    "desafío",
+    "RETO"
+   ],
+   [
+    "cien",
+    "C"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Derecho» es la definición. RETO (desafío) encierra C (cien en romano): RE(C)TO = RECTO."
+ },
+ "MOVER": {
+  "c": "Metro y cero antes de contemplar: trasladar",
+  "d": "trasladar",
+  "w": "M+O+VER",
+  "g": [
+   [
+    "Metro",
+    "M"
+   ],
+   [
+    "cero",
+    "O"
+   ],
+   [
+    "contemplar",
+    "VER"
+   ]
+  ],
+  "t": "charada",
+  "x": "«trasladar» es la definición. Metro = M, cero = O, contemplar = VER: M + O + VER = MOVER."
+ },
+ "ARRESTAR": {
+  "c": "Detener argón con rey y permanecer",
+  "d": "Detener",
+  "w": "AR+R+ESTAR",
+  "g": [
+   [
+    "argón",
+    "AR"
+   ],
+   [
+    "rey",
+    "R"
+   ],
+   [
+    "permanecer",
+    "ESTAR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Detener» es la definición. Argón = AR, rey = R, permanecer = ESTAR: AR + R + ESTAR = ARRESTAR."
+ },
+ "ATENDER": {
+  "c": "Despachar: alfil para colgar la ropa",
+  "d": "Despachar",
+  "w": "A+TENDER",
+  "g": [
+   [
+    "alfil",
+    "A"
+   ],
+   [
+    "colgar la ropa",
+    "TENDER"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Despachar» es la definición (atender a un cliente). Alfil = A (ajedrez), colgar la ropa = TENDER: A + TENDER = ATENDER."
+ },
+ "ESTUDIADO": {
+  "c": "Pensado: examina la nota",
+  "d": "Pensado",
+  "w": "ESTUDIA+DO",
+  "g": [
+   [
+    "examina",
+    "ESTUDIA"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Pensado» es la definición. Examina = ESTUDIA, nota = DO: ESTUDIA + DO = ESTUDIADO."
+ },
+ "ANZUELO": {
+  "c": "Cebo: lanzo, confundido, a la Unión Europea",
+  "d": "Cebo",
+  "w": "ANA(LANZO+UE)",
+  "g": [
+   [
+    "lanzo",
+    "LANZO"
+   ],
+   [
+    "Unión Europea",
+    "UE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Cebo» es la definición. Las letras de LANZO + UE (Unión Europea), «confundido», dan ANZUELO."
+ },
+ "ECHAR": {
+  "c": "Expulsar: tira al rey",
+  "d": "Expulsar",
+  "w": "ECHA+R",
+  "g": [
+   [
+    "tira",
+    "ECHA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Expulsar» es la definición. Tira = ECHA, rey = R (ajedrez): ECHA + R = ECHAR."
+ },
+ "DETRAS": {
+  "c": "A la espalda, en el verde trasladado",
+  "d": "A la espalda",
+  "w": "HID(verde trasladado)",
+  "g": [],
+  "t": "oculta",
+  "x": "«A la espalda» es la definición. «en» avisa de una palabra escondida: verDE TRASladado → DETRÁS."
+ },
+ "DECEPCION": {
+  "c": "Concedí pe revuelta: desengaño",
+  "d": "desengaño",
+  "w": "ANA(CONCEDI+PE)",
+  "g": [
+   [
+    "Concedí",
+    "CONCEDI"
+   ],
+   [
+    "pe",
+    "PE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«desengaño» es la definición. Las letras de CONCEDÍ + PE (la letra P), «revuelta», dan DECEPCIÓN."
+ },
+ "SOSPECHAR": {
+  "c": "Señal de socorro, fósforo y despedir: recelar",
+  "d": "recelar",
+  "w": "SOS+P+ECHAR",
+  "g": [
+   [
+    "Señal de socorro",
+    "SOS"
+   ],
+   [
+    "fósforo",
+    "P"
+   ],
+   [
+    "despedir",
+    "ECHAR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«recelar» es la definición. Señal de socorro = SOS, fósforo = P, despedir = ECHAR: SOS + P + ECHAR = SOSPECHAR."
+ },
+ "SELVA": {
+  "c": "Jungla: que laves sin cuidado",
+  "d": "Jungla",
+  "w": "ANA(LAVES)",
+  "g": [
+   [
+    "laves",
+    "LAVES"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Jungla» es la definición. LAVES, «sin cuidado» (desordenada), da SELVA."
+ },
+ "CHINA": {
+  "c": "Porcelana en un sándwich inacabado",
+  "d": "Porcelana",
+  "w": "HID(sándwich inacabado)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Porcelana» es la definición. «en» avisa de una palabra escondida: sándwiCH INAcabado → CHINA."
+ },
+ "FRESA": {
+  "c": "Francia y aquella, fruta roja",
+  "d": "fruta roja",
+  "w": "FR+ESA",
+  "g": [
+   [
+    "Francia",
+    "FR"
+   ],
+   [
+    "aquella",
+    "ESA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«fruta roja» es la definición. Francia = FR (su código), aquella = ESA: FR + ESA = FRESA."
+ },
+ "SENDERO": {
+  "c": "Camino de órdenes descolocadas",
+  "d": "Camino",
+  "w": "ANA(ORDENES)",
+  "g": [
+   [
+    "órdenes",
+    "ORDENES"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Camino» es la definición. ÓRDENES, «descolocadas», da SENDERO."
+ },
+ "METRO": {
+  "c": "Transporte subterráneo: teme trozos en su interior",
+  "d": "Transporte subterráneo",
+  "w": "HID(teme trozos)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Transporte subterráneo» es la definición. «en su interior» avisa de una palabra escondida: teMETROzos → METRO."
+ },
+ "VERDAD": {
+  "c": "Contemplar y regalad lo cierto",
+  "d": "lo cierto",
+  "w": "VER+DAD",
+  "g": [
+   [
+    "Contemplar",
+    "VER"
+   ],
+   [
+    "regalad",
+    "DAD"
+   ]
+  ],
+  "t": "charada",
+  "x": "«lo cierto» es la definición. Contemplar = VER, regalad = DAD: VER + DAD = VERDAD."
+ },
+ "SILLON": {
+  "c": "Asiento grande en el pasillo nuevo",
+  "d": "Asiento grande",
+  "w": "HID(pasillo nuevo)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Asiento grande» es la definición. «en» avisa de una palabra escondida: paSILLO Nuevo → SILLÓN. «nuevo» no es un anagrama: es parte del escondite."
+ },
+ "HUNDIR": {
+  "c": "Escapar con neodimio dentro: echar a pique",
+  "d": "echar a pique",
+  "w": "IN(HUIR,ND)",
+  "g": [
+   [
+    "Escapar",
+    "HUIR"
+   ],
+   [
+    "neodimio",
+    "ND"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«echar a pique» es la definición. Escapar = HUIR, con ND (neodimio) dentro: HU(ND)IR = HUNDIR."
+ },
+ "MAPA": {
+  "c": "Plano que esconde la cama para dos",
+  "d": "Plano",
+  "w": "HID(cama para dos)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Plano» es la definición. «esconde» avisa de una palabra escondida: caMA PAra → MAPA."
+ },
+ "TARJETA": {
+  "c": "Postal: defecto sin acabar y mucha cara",
+  "d": "Postal",
+  "w": "COL(TARA)+JETA",
+  "g": [
+   [
+    "defecto",
+    "TARA"
+   ],
+   [
+    "mucha cara",
+    "JETA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Postal» es la definición. Defecto = TARA, «sin acabar» = TAR; mucha cara = JETA: TAR + JETA = TARJETA."
+ },
+ "BRUJO": {
+  "c": "Mago que bajo rayos urde juegos ocultos, al principio",
+  "d": "Mago",
+  "w": "INI(bajo rayos urde juegos ocultos)",
+  "g": [],
+  "t": "iniciales",
+  "x": "«Mago» es la definición. «al principio» pide las iniciales: Bajo Rayos Urde Juegos Ocultos → BRUJO."
+ },
+ "AROMA": {
+  "c": "Fragancia: arma que guarda nada",
+  "d": "Fragancia",
+  "w": "IN(ARMA,O)",
+  "g": [
+   [
+    "arma",
+    "ARMA"
+   ],
+   [
+    "nada",
+    "O"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Fragancia» es la definición. ARMA guarda O (nada, cero): AR(O)MA = AROMA."
+ },
+ "ATERRIZAR": {
+  "c": "Tomar tierra: ir a terraza revuelta",
+  "d": "Tomar tierra",
+  "w": "ANA(IR+TERRAZA)",
+  "g": [
+   [
+    "ir",
+    "IR"
+   ],
+   [
+    "terraza",
+    "TERRAZA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Tomar tierra» es la definición. Las letras de IR + TERRAZA, «revuelta», dan ATERRIZAR."
+ },
+ "LEIDO": {
+  "c": "Culto, lo encierra un noble idolatrado",
+  "d": "Culto",
+  "w": "HID(noble idolatrado)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Culto» es la definición. «lo encierra» avisa de una palabra escondida: nobLE IDOlatrado → LEÍDO."
+ },
+ "AUTOS": {
+  "c": "Carros de expedientes judiciales",
+  "d": "Carros",
+  "w": "AUTOS",
+  "g": [
+   [
+    "expedientes judiciales",
+    "AUTOS"
+   ]
+  ],
+  "t": "doble",
+  "x": "Doble definición: «Carros» y «expedientes judiciales» (los autos de un juicio) → AUTOS."
+ },
+ "PASO": {
+  "c": "Huella de un paseo que pierde el este",
+  "d": "Huella",
+  "w": "DEL(PASEO,E)",
+  "g": [
+   [
+    "paseo",
+    "PASEO"
+   ],
+   [
+    "este",
+    "E"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Huella» es la definición. PASEO pierde la E (este): PASO."
+ },
+ "JUSTICIA": {
+  "c": "Recto sin final, uno y los espías americanos: equidad",
+  "d": "equidad",
+  "w": "COL(JUSTO)+I+CIA",
+  "g": [
+   [
+    "Recto",
+    "JUSTO"
+   ],
+   [
+    "uno",
+    "I"
+   ],
+   [
+    "espías americanos",
+    "CIA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«equidad» es la definición. Recto = JUSTO, «sin final» = JUST; uno = I (romano); los espías americanos = CIA: JUST + I + CIA = JUSTICIA."
+ },
+ "ALIANZA": {
+  "c": "Pacto: subida que acoge a Ian",
+  "d": "Pacto",
+  "w": "IN(ALZA,IAN)",
+  "g": [
+   [
+    "subida",
+    "ALZA"
+   ],
+   [
+    "Ian",
+    "IAN"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Pacto» es la definición. Subida = ALZA, que acoge a IAN: AL(IAN)ZA = ALIANZA."
+ },
+ "MARCADO": {
+  "c": "Récord con nota: señalado",
+  "d": "señalado",
+  "w": "MARCA+DO",
+  "g": [
+   [
+    "Récord",
+    "MARCA"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«señalado» es la definición. Récord = MARCA, nota = DO: MARCA + DO = MARCADO."
+ },
+ "REMOTO": {
+  "c": "Lejano: nota y Harley",
+  "d": "Lejano",
+  "w": "RE+MOTO",
+  "g": [
+   [
+    "nota",
+    "RE"
+   ],
+   [
+    "Harley",
+    "MOTO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Lejano» es la definición. Nota = RE, una Harley = MOTO: RE + MOTO = REMOTO."
+ },
+ "BELLO": {
+  "c": "Pelo sin calcio: hermoso",
+  "d": "hermoso",
+  "w": "DEL(CABELLO,CA)",
+  "g": [
+   [
+    "Pelo",
+    "CABELLO"
+   ],
+   [
+    "calcio",
+    "CA"
+   ]
+  ],
+  "t": "resta",
+  "x": "«hermoso» es la definición. Pelo = CABELLO, sin CA (calcio): BELLO."
+ },
+ "QUEMAR": {
+  "c": "Abrasa al rey: incendiar",
+  "d": "incendiar",
+  "w": "QUEMA+R",
+  "g": [
+   [
+    "Abrasa",
+    "QUEMA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«incendiar» es la definición. Abrasa = QUEMA, rey = R (ajedrez): QUEMA + R = QUEMAR."
+ },
+ "ACERO": {
+  "c": "Alfil con rosco: aleación dura",
+  "d": "aleación dura",
+  "w": "A+CERO",
+  "g": [
+   [
+    "Alfil",
+    "A"
+   ],
+   [
+    "rosco",
+    "CERO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«aleación dura» es la definición. Alfil = A (ajedrez), rosco = CERO: A + CERO = ACERO."
+ },
+ "CUOTA": {
+  "c": "Pago fijo: cada uno ofrece tu aporte, de entrada",
+  "d": "Pago fijo",
+  "w": "INI(cada uno ofrece tu aporte)",
+  "g": [],
+  "t": "iniciales",
+  "x": "«Pago fijo» es la definición. «de entrada» pide las iniciales: Cada Uno Ofrece Tu Aporte → CUOTA."
+ },
+ "DISPARADO": {
+  "c": "Abre fuego con nota: por las nubes",
+  "d": "por las nubes",
+  "w": "DISPARA+DO",
+  "g": [
+   [
+    "Abre fuego",
+    "DISPARA"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«por las nubes» es la definición (precios disparados). Abre fuego = DISPARA, nota = DO: DISPARA + DO = DISPARADO."
+ },
+ "MANGO": {
+  "c": "Asa de la mano que agarra un gramo",
+  "d": "Asa",
+  "w": "IN(MANO,G)",
+  "g": [
+   [
+    "mano",
+    "MANO"
+   ],
+   [
+    "gramo",
+    "G"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Asa» es la definición. MANO agarra G (gramo): MAN(G)O = MANGO."
+ },
+ "SEÑORITA": {
+  "c": "Joven soltera: una doña que acoge a Italia",
+  "d": "Joven soltera",
+  "w": "IN(SEÑORA,IT)",
+  "g": [
+   [
+    "doña",
+    "SEÑORA"
+   ],
+   [
+    "Italia",
+    "IT"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Joven soltera» es la definición. Doña = SEÑORA, que acoge IT (Italia): SEÑOR(IT)A = SEÑORITA."
+ },
+ "PAGA": {
+  "c": "Página con alfil: sueldo",
+  "d": "sueldo",
+  "w": "PAG+A",
+  "g": [
+   [
+    "Página",
+    "PAG"
+   ],
+   [
+    "alfil",
+    "A"
+   ]
+  ],
+  "t": "charada",
+  "x": "«sueldo» es la definición. Página = PÁG (abreviatura), alfil = A: PAG + A = PAGA."
+ },
+ "FLOR": {
+  "c": "Rosa escondida de vuelta en control fino",
+  "d": "Rosa",
+  "w": "HIDR(control fino)",
+  "g": [],
+  "t": "oculta al revés",
+  "x": "«Rosa» es la definición. En contROL Fino está ROLF, que «de vuelta» da FLOR."
+ },
+ "CICATRIZ": {
+  "c": "Señal de la herida: actriz desfigurada por cien y uno",
+  "d": "Señal de la herida",
+  "w": "ANA(ACTRIZ+C+I)",
+  "g": [
+   [
+    "actriz",
+    "ACTRIZ"
+   ],
+   [
+    "cien",
+    "C"
+   ],
+   [
+    "uno",
+    "I"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Señal de la herida» es la definición. ACTRIZ + C (cien) + I (uno), «desfigurada», da CICATRIZ."
+ },
+ "BOLSA": {
+  "c": "Bola con el sur dentro: mercado de valores",
+  "d": "mercado de valores",
+  "w": "IN(BOLA,S)",
+  "g": [
+   [
+    "Bola",
+    "BOLA"
+   ],
+   [
+    "sur",
+    "S"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«mercado de valores» es la definición. BOLA con S (sur) dentro: BOL(S)A = BOLSA."
+ },
+ "PECHO": {
+  "c": "Torso: peón que arrojo",
+  "d": "Torso",
+  "w": "P+ECHO",
+  "g": [
+   [
+    "peón",
+    "P"
+   ],
+   [
+    "arrojo",
+    "ECHO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Torso» es la definición. Peón = P (ajedrez), arrojo = ECHO: P + ECHO = PECHO. Ojo: «arrojo» aquí no es valentía, es tirar."
+ },
+ "CLIMA": {
+  "c": "Cien con la capital de Perú: el tiempo",
+  "d": "el tiempo",
+  "w": "C+LIMA",
+  "g": [
+   [
+    "Cien",
+    "C"
+   ],
+   [
+    "capital de Perú",
+    "LIMA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«el tiempo» es la definición. Cien = C (romano), capital de Perú = LIMA: C + LIMA = CLIMA."
+ },
+ "CABRA": {
+  "c": "Rumiante: rostro que acoge al boro",
+  "d": "Rumiante",
+  "w": "IN(CARA,B)",
+  "g": [
+   [
+    "rostro",
+    "CARA"
+   ],
+   [
+    "boro",
+    "B"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Rumiante» es la definición. Rostro = CARA, que acoge B (boro): CA(B)RA = CABRA."
+ },
+ "SUSPIRO": {
+  "c": "Exhalación: los suyos, tres catorce y una letra griega",
+  "d": "Exhalación",
+  "w": "SUS+PI+RO",
+  "g": [
+   [
+    "los suyos",
+    "SUS"
+   ],
+   [
+    "tres catorce",
+    "PI"
+   ],
+   [
+    "letra griega",
+    "RO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Exhalación» es la definición. Los suyos = SUS, tres catorce = PI (3,14…), letra griega = RO: SUS + PI + RO = SUSPIRO."
+ },
+ "ESTROPEAR": {
+  "c": "Dañar: repostera torpe",
+  "d": "Dañar",
+  "w": "ANA(REPOSTERA)",
+  "g": [
+   [
+    "repostera",
+    "REPOSTERA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Dañar» es la definición. REPOSTERA, «torpe» (revuelta), da ESTROPEAR."
+ },
+ "ACTO": {
+  "c": "Ceremonia en la que Isaac toma parte",
+  "d": "Ceremonia",
+  "w": "HID(Isaac toma)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Ceremonia» es la definición. «toma parte» avisa de una palabra escondida: IsaACTOma → ACTO."
+ },
+ "PASEO": {
+  "c": "Vuelta: huella con este dentro",
+  "d": "Vuelta",
+  "w": "IN(PASO,E)",
+  "g": [
+   [
+    "huella",
+    "PASO"
+   ],
+   [
+    "este",
+    "E"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Vuelta» es la definición. Huella = PASO, con E (este) dentro: PAS(E)O = PASEO."
+ },
+ "COMER": {
+  "c": "Almorzar: sala de comidas sin nota",
+  "d": "Almorzar",
+  "w": "DEL(COMEDOR,DO)",
+  "g": [
+   [
+    "sala de comidas",
+    "COMEDOR"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Almorzar» es la definición. Sala de comidas = COMEDOR, sin DO (nota): COMER."
+ },
+ "SANAR": {
+  "c": "Curar: capital de Yemen con rey",
+  "d": "Curar",
+  "w": "SANA+R",
+  "g": [
+   [
+    "capital de Yemen",
+    "SANA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Curar» es la definición. Capital de Yemen = SANÁ, rey = R: SANA + R = SANAR."
+ },
+ "VAGO": {
+  "c": "Holgazán: vehículo del tren sin norte",
+  "d": "Holgazán",
+  "w": "DEL(VAGON,N)",
+  "g": [
+   [
+    "vehículo del tren",
+    "VAGON"
+   ],
+   [
+    "norte",
+    "N"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Holgazán» es la definición. Vehículo del tren = VAGÓN, sin N (norte): VAGO."
+ },
+ "QUITA": {
+  "c": "Aparta: ¡fuera de aquí!",
+  "d": "Aparta",
+  "w": "QUITA",
+  "g": [
+   [
+    "fuera de aquí",
+    "QUITA"
+   ]
+  ],
+  "t": "doble",
+  "x": "Doble definición: «Aparta» (quita de en medio) y «¡fuera de aquí!» (¡quita!) → QUITA."
+ },
+ "DESMAYO": {
+  "c": "Vahído: que entregues un mes primaveral",
+  "d": "Vahído",
+  "w": "DES+MAYO",
+  "g": [
+   [
+    "entregues",
+    "DES"
+   ],
+   [
+    "mes primaveral",
+    "MAYO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Vahído» es la definición. Que entregues = DES, mes primaveral = MAYO: DES + MAYO = DESMAYO."
+ },
+ "GRAVE": {
+  "c": "Serio: grado y una paloma, por ejemplo",
+  "d": "Serio",
+  "w": "GR+AVE",
+  "g": [
+   [
+    "grado",
+    "GR"
+   ],
+   [
+    "una paloma, por ejemplo",
+    "AVE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Serio» es la definición. Grado = GR (abreviatura), una paloma, por ejemplo = AVE: GR + AVE = GRAVE."
+ },
+ "RAMA": {
+  "c": "Vástago que vuelve a querer",
+  "d": "Vástago",
+  "w": "REV(AMAR)",
+  "g": [
+   [
+    "querer",
+    "AMAR"
+   ]
+  ],
+  "t": "reverso",
+  "x": "«Vástago» es la definición. Querer = AMAR, que «vuelve» (al revés) da RAMA."
+ },
+ "LEAL": {
+  "c": "Fiel: lícito sin un gramo",
+  "d": "Fiel",
+  "w": "DEL(LEGAL,G)",
+  "g": [
+   [
+    "lícito",
+    "LEGAL"
+   ],
+   [
+    "gramo",
+    "G"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Fiel» es la definición. Lícito = LEGAL, sin G (gramo): LEAL."
+ },
+ "ENSEÑAR": {
+  "c": "Instruir: dentro, gesto y rey",
+  "d": "Instruir",
+  "w": "EN+SEÑA+R",
+  "g": [
+   [
+    "dentro",
+    "EN"
+   ],
+   [
+    "gesto",
+    "SEÑA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Instruir» es la definición. Dentro = EN, gesto = SEÑA, rey = R: EN + SEÑA + R = ENSEÑAR."
+ },
+ "DISFRUTAR": {
+  "c": "Pasarlo bien: goza el rey",
+  "d": "Pasarlo bien",
+  "w": "DISFRUTA+R",
+  "g": [
+   [
+    "goza",
+    "DISFRUTA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Pasarlo bien» es la definición. Goza = DISFRUTA, el rey = R: DISFRUTA + R = DISFRUTAR."
+ },
+ "ACADEMICO": {
+  "c": "Universitario: comedia con calcio, dislocada",
+  "d": "Universitario",
+  "w": "ANA(COMEDIA+CA)",
+  "g": [
+   [
+    "comedia",
+    "COMEDIA"
+   ],
+   [
+    "calcio",
+    "CA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Universitario» es la definición. COMEDIA + CA (calcio), «dislocada», da ACADÉMICO."
+ },
+ "CISNE": {
+  "c": "Ave: cine con sur en su interior",
+  "d": "Ave",
+  "w": "IN(CINE,S)",
+  "g": [
+   [
+    "cine",
+    "CINE"
+   ],
+   [
+    "sur",
+    "S"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Ave» es la definición. CINE con S (sur) dentro: CI(S)NE = CISNE."
+ },
+ "LLORO": {
+  "c": "Sollozo en el pollo rojo",
+  "d": "Sollozo",
+  "w": "HID(pollo rojo)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Sollozo» es la definición. «en» avisa de una palabra escondida: poLLO ROjo → LLORO."
+ },
+ "VENA": {
+  "c": "Vaso sanguíneo: mire con el norte dentro",
+  "d": "Vaso sanguíneo",
+  "w": "IN(VEA,N)",
+  "g": [
+   [
+    "mire",
+    "VEA"
+   ],
+   [
+    "norte",
+    "N"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Vaso sanguíneo» es la definición. Mire = VEA, con N (norte) dentro: VE(N)A = VENA."
+ },
+ "GORDO": {
+  "c": "Obeso: Igor dormido, en parte",
+  "d": "Obeso",
+  "w": "HID(Igor dormido)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Obeso» es la definición. «en parte» avisa de una palabra escondida: iGOR DOrmido → GORDO."
+ },
+ "AVENIDA": {
+  "c": "Bulevar: acudid entre dos alfiles",
+  "d": "Bulevar",
+  "w": "IN(A+A,VENID)",
+  "g": [
+   [
+    "acudid",
+    "VENID"
+   ],
+   [
+    "alfiles",
+    "A"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Bulevar» es la definición. Acudid = VENID, entre dos alfiles (A y A): A(VENID)A = AVENIDA."
+ },
+ "LEGITIMO": {
+  "c": "Auténtico: timo al gil del este, enredado",
+  "d": "Auténtico",
+  "w": "ANA(TIMO+GIL+E)",
+  "g": [
+   [
+    "timo",
+    "TIMO"
+   ],
+   [
+    "gil",
+    "GIL"
+   ],
+   [
+    "este",
+    "E"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Auténtico» es la definición. TIMO + GIL + E (este), «enredado», da LEGÍTIMO."
+ },
+ "RADIO": {
+  "c": "Dios del sol egipcio entregó la emisora",
+  "d": "la emisora",
+  "w": "RA+DIO",
+  "g": [
+   [
+    "Dios del sol egipcio",
+    "RA"
+   ],
+   [
+    "entregó",
+    "DIO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«la emisora» es la definición. El dios del sol egipcio = RA, entregó = DIO: RA + DIO = RADIO."
+ },
+ "COFRE": {
+  "c": "Arca que guarda un marco frecuente",
+  "d": "Arca",
+  "w": "HID(marco frecuente)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Arca» es la definición. «que guarda» avisa de una palabra escondida: marCO FREcuente → COFRE."
+ },
+ "VALIENTE": {
+  "c": "Bravo: Levante y uno, agitados",
+  "d": "Bravo",
+  "w": "ANA(LEVANTE+I)",
+  "g": [
+   [
+    "Levante",
+    "LEVANTE"
+   ],
+   [
+    "uno",
+    "I"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Bravo» es la definición. LEVANTE + I (uno), «agitados», da VALIENTE."
+ },
+ "COLEGIO": {
+  "c": "Centro escolar: cien con elogio desordenado",
+  "d": "Centro escolar",
+  "w": "ANA(ELOGIO+C)",
+  "g": [
+   [
+    "cien",
+    "C"
+   ],
+   [
+    "elogio",
+    "ELOGIO"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Centro escolar» es la definición. ELOGIO + C (cien), «desordenado», da COLEGIO."
+ },
+ "PERIODICO": {
+  "c": "Diario: creo que pidió un cambio",
+  "d": "Diario",
+  "w": "ANA(CREO+PIDIO)",
+  "g": [
+   [
+    "creo",
+    "CREO"
+   ],
+   [
+    "pidió",
+    "PIDIO"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Diario» es la definición. CREO + PIDIÓ, con «un cambio» (revueltas), da PERIÓDICO."
+ },
+ "CALDO": {
+  "c": "Sopa: silencioso sin nota",
+  "d": "Sopa",
+  "w": "DEL(CALLADO,LA)",
+  "g": [
+   [
+    "silencioso",
+    "CALLADO"
+   ],
+   [
+    "nota",
+    "LA"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Sopa» es la definición. Silencioso = CALLADO, sin LA (nota): CALDO."
+ },
+ "RARA": {
+  "c": "Extraña pareja de dioses del sol egipcios",
+  "d": "Extraña",
+  "w": "RA+RA",
+  "g": [
+   [
+    "dioses del sol egipcios",
+    "RA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Extraña» es la definición. Una pareja del dios del sol egipcio: RA + RA = RARA."
+ },
+ "ARDIENTE": {
+  "c": "Fogoso: argón y muela",
+  "d": "Fogoso",
+  "w": "AR+DIENTE",
+  "g": [
+   [
+    "argón",
+    "AR"
+   ],
+   [
+    "muela",
+    "DIENTE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Fogoso» es la definición. Argón = AR, muela = DIENTE: AR + DIENTE = ARDIENTE."
+ },
+ "VINO": {
+  "c": "Llegó: seis y negación",
+  "d": "Llegó",
+  "w": "VI+NO",
+  "g": [
+   [
+    "seis",
+    "VI"
+   ],
+   [
+    "negación",
+    "NO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Llegó» es la definición (no es la bebida). Seis = VI (romano), negación = NO: VI + NO = VINO."
+ },
+ "ECHADO": {
+  "c": "Tumbado: despide nota",
+  "d": "Tumbado",
+  "w": "ECHA+DO",
+  "g": [
+   [
+    "despide",
+    "ECHA"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Tumbado» es la definición. Despide = ECHA, nota = DO: ECHA + DO = ECHADO."
+ },
+ "REGISTRAR": {
+  "c": "Anotar: gritar a la res, alterado",
+  "d": "Anotar",
+  "w": "ANA(GRITAR+RES)",
+  "g": [
+   [
+    "gritar",
+    "GRITAR"
+   ],
+   [
+    "res",
+    "RES"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Anotar» es la definición. GRITAR + RES, «alterado», da REGISTRAR."
+ },
+ "DOMINANTE": {
+  "c": "Mandón: donante que guarda una nota",
+  "d": "Mandón",
+  "w": "IN(DONANTE,MI)",
+  "g": [
+   [
+    "donante",
+    "DONANTE"
+   ],
+   [
+    "nota",
+    "MI"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Mandón» es la definición. DONANTE guarda MI (nota): DO(MI)NANTE = DOMINANTE."
+ },
+ "COPIA": {
+  "c": "Calco: trofeo con uno dentro",
+  "d": "Calco",
+  "w": "IN(COPA,I)",
+  "g": [
+   [
+    "trofeo",
+    "COPA"
+   ],
+   [
+    "uno",
+    "I"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Calco» es la definición. Trofeo = COPA, con I (uno) dentro: COP(I)A = COPIA."
+ },
+ "COBRE": {
+  "c": "Cien que trabaje: metal rojizo",
+  "d": "metal rojizo",
+  "w": "C+OBRE",
+  "g": [
+   [
+    "Cien",
+    "C"
+   ],
+   [
+    "trabaje",
+    "OBRE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«metal rojizo» es la definición. Cien = C (romano), que trabaje = OBRE: C + OBRE = COBRE."
+ },
+ "PASTA": {
+  "c": "Dinero: pierna de animal con sur dentro",
+  "d": "Dinero",
+  "w": "IN(PATA,S)",
+  "g": [
+   [
+    "pierna de animal",
+    "PATA"
+   ],
+   [
+    "sur",
+    "S"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Dinero» es la definición (tener pasta). Pierna de animal = PATA, con S (sur) dentro: PA(S)TA = PASTA."
+ },
+ "BICHO": {
+  "c": "Insecto escondido: subí chocolate",
+  "d": "Insecto",
+  "w": "HID(subí chocolate)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Insecto» es la definición. «escondido» avisa de una palabra escondida: suBÍ CHOcolate → BICHO."
+ },
+ "INVENCION": {
+  "c": "Hallazgo: el indio ganó al norte",
+  "d": "Hallazgo",
+  "w": "IN+VENCIO+N",
+  "g": [
+   [
+    "indio",
+    "IN"
+   ],
+   [
+    "ganó",
+    "VENCIO"
+   ],
+   [
+    "norte",
+    "N"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Hallazgo» es la definición. El indio no es una persona: es el elemento IN. Ganó = VENCIÓ, norte = N: IN + VENCIÓ + N = INVENCIÓN."
+ },
+ "FLOJO": {
+  "c": "Poco tenso: Francia, cincuenta y ¡cuidado!",
+  "d": "Poco tenso",
+  "w": "F+L+OJO",
+  "g": [
+   [
+    "Francia",
+    "F"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ],
+   [
+    "cuidado",
+    "OJO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Poco tenso» es la definición. Francia = F, cincuenta = L (romano), ¡cuidado! = ¡OJO!: F + L + OJO = FLOJO."
+ },
+ "HUIDA": {
+  "c": "Hidrógeno, uranio y partida: escapada",
+  "d": "escapada",
+  "w": "H+U+IDA",
+  "g": [
+   [
+    "Hidrógeno",
+    "H"
+   ],
+   [
+    "uranio",
+    "U"
+   ],
+   [
+    "partida",
+    "IDA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«escapada» es la definición. Hidrógeno = H, uranio = U, partida = IDA: H + U + IDA = HUIDA."
+ },
+ "CRISIS": {
+  "c": "Cien, rey y diosa egipcia: momento crítico",
+  "d": "momento crítico",
+  "w": "C+R+ISIS",
+  "g": [
+   [
+    "Cien",
+    "C"
+   ],
+   [
+    "rey",
+    "R"
+   ],
+   [
+    "diosa egipcia",
+    "ISIS"
+   ]
+  ],
+  "t": "charada",
+  "x": "«momento crítico» es la definición. Cien = C, rey = R, diosa egipcia = ISIS: C + R + ISIS = CRISIS."
+ },
+ "DEBE": {
+  "c": "Tiene que: columna de cargos",
+  "d": "Tiene que",
+  "w": "DEBE",
+  "g": [
+   [
+    "columna de cargos",
+    "DEBE"
+   ]
+  ],
+  "t": "doble",
+  "x": "Doble definición: «Tiene que» (debe) y «columna de cargos» (el debe de una cuenta) → DEBE."
+ },
+ "PROYECTO": {
+  "c": "Plan: yo, corte y peón, en desorden",
+  "d": "Plan",
+  "w": "ANA(YO+CORTE+P)",
+  "g": [
+   [
+    "yo",
+    "YO"
+   ],
+   [
+    "corte",
+    "CORTE"
+   ],
+   [
+    "peón",
+    "P"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Plan» es la definición. YO + CORTE + P (peón), «en desorden», da PROYECTO."
+ },
+ "COMIENZO": {
+  "c": "Inicio: empezó con uno dentro",
+  "d": "Inicio",
+  "w": "IN(COMENZO,I)",
+  "g": [
+   [
+    "empezó",
+    "COMENZO"
+   ],
+   [
+    "uno",
+    "I"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Inicio» es la definición. Empezó = COMENZÓ, con I (uno) dentro: COM(I)ENZO = COMIENZO."
+ },
+ "FILOSOFIA": {
+  "c": "Amor a la sabiduría: solo uno en la FIFA, revuelto",
+  "d": "Amor a la sabiduría",
+  "w": "ANA(SOLO+I+FIFA)",
+  "g": [
+   [
+    "solo",
+    "SOLO"
+   ],
+   [
+    "uno",
+    "I"
+   ],
+   [
+    "FIFA",
+    "FIFA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Amor a la sabiduría» es la definición (lo que significa la palabra en griego). SOLO + I (uno) + FIFA, «revuelto», da FILOSOFÍA."
+ },
+ "VIGILAR": {
+  "c": "Velar: seis, un tonto y argón",
+  "d": "Velar",
+  "w": "VI+GIL+AR",
+  "g": [
+   [
+    "seis",
+    "VI"
+   ],
+   [
+    "tonto",
+    "GIL"
+   ],
+   [
+    "argón",
+    "AR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Velar» es la definición. Seis = VI (romano), un tonto = GIL, argón = AR: VI + GIL + AR = VIGILAR."
+ },
+ "NOTA": {
+  "c": "Sobresaliente, o la, por ejemplo",
+  "d": "Sobresaliente",
+  "w": "NOTA",
+  "g": [
+   [
+    "o la, por ejemplo",
+    "NOTA"
+   ]
+  ],
+  "t": "doble",
+  "x": "Doble definición: un «Sobresaliente» es una nota, y «la» también lo es, en el pentagrama → NOTA."
+ },
+ "LIMPIO": {
+  "c": "Aseado, lo esconde el impío",
+  "d": "Aseado",
+  "w": "HID(el impío)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Aseado» es la definición. «lo esconde» avisa de una palabra escondida: eL IMPÍO → LIMPIO."
+ },
+ "ALTERAR": {
+  "c": "Cambiar el ara con erbio dentro",
+  "d": "Cambiar",
+  "w": "IN(ALTAR,ER)",
+  "g": [
+   [
+    "ara",
+    "ALTAR"
+   ],
+   [
+    "erbio",
+    "ER"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Cambiar» es la definición. Ara = ALTAR, con ER (erbio) dentro: ALT(ER)AR = ALTERAR."
+ },
+ "VERGUENZA": {
+  "c": "Rubor: que el zar se vengue, enloquecido",
+  "d": "Rubor",
+  "w": "ANA(ZAR+VENGUE)",
+  "g": [
+   [
+    "zar",
+    "ZAR"
+   ],
+   [
+    "vengue",
+    "VENGUE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Rubor» es la definición. ZAR + VENGUE, «enloquecido», da VERGÜENZA."
+ },
+ "LIMON": {
+  "c": "Fruta ácida que Dalí monta, en parte",
+  "d": "Fruta ácida",
+  "w": "HID(Dalí monta)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Fruta ácida» es la definición. «en parte» avisa de una palabra escondida: DaLÍ MONta → LIMÓN."
+ },
+ "AMADO": {
+  "c": "Querido: dueña con nota",
+  "d": "Querido",
+  "w": "AMA+DO",
+  "g": [
+   [
+    "dueña",
+    "AMA"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Querido» es la definición. Dueña = AMA, nota = DO: AMA + DO = AMADO."
+ },
+ "PRONTO": {
+  "c": "Enseguida: portón abatido",
+  "d": "Enseguida",
+  "w": "ANA(PORTON)",
+  "g": [
+   [
+    "portón",
+    "PORTON"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Enseguida» es la definición. PORTÓN, «abatido» (revuelto), da PRONTO."
+ },
+ "PELIGROSO": {
+  "c": "Arriesgado: amenaza al suroeste",
+  "d": "Arriesgado",
+  "w": "PELIGRO+SO",
+  "g": [
+   [
+    "amenaza",
+    "PELIGRO"
+   ],
+   [
+    "suroeste",
+    "SO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Arriesgado» es la definición. Amenaza = PELIGRO, suroeste = SO: PELIGRO + SO = PELIGROSO."
+ },
+ "BORRADOR": {
+  "c": "Esbozo: suprimir con una nota dentro",
+  "d": "Esbozo",
+  "w": "IN(BORRAR,DO)",
+  "g": [
+   [
+    "suprimir",
+    "BORRAR"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Esbozo» es la definición. Suprimir = BORRAR, con DO (una nota) dentro: BORRA(DO)R = BORRADOR."
+ },
+ "GRANDIOSO": {
+  "c": "Espectacular: semilla que acoge a un ser supremo",
+  "d": "Espectacular",
+  "w": "IN(GRANO,DIOS)",
+  "g": [
+   [
+    "semilla",
+    "GRANO"
+   ],
+   [
+    "ser supremo",
+    "DIOS"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Espectacular» es la definición. Semilla = GRANO, que acoge a DIOS (ser supremo): GRAN(DIOS)O = GRANDIOSO."
+ },
+ "VELO": {
+  "c": "Tela fina: miro con cincuenta dentro",
+  "d": "Tela fina",
+  "w": "IN(VEO,L)",
+  "g": [
+   [
+    "miro",
+    "VEO"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Tela fina» es la definición. Miro = VEO, con L (cincuenta) dentro: VE(L)O = VELO."
+ },
+ "PIÑA": {
+  "c": "Fruta tropical, grupo muy unido",
+  "d": "Fruta tropical",
+  "w": "PIÑA",
+  "g": [
+   [
+    "grupo muy unido",
+    "PIÑA"
+   ]
+  ],
+  "t": "doble",
+  "x": "Doble definición: «Fruta tropical» y «grupo muy unido» (hacer piña) → PIÑA."
+ },
+ "MENDIGO": {
+  "c": "Pordiosero: genio de quinientos mil, arruinado",
+  "d": "Pordiosero",
+  "w": "ANA(GENIO+D+M)",
+  "g": [
+   [
+    "genio",
+    "GENIO"
+   ],
+   [
+    "quinientos",
+    "D"
+   ],
+   [
+    "mil",
+    "M"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Pordiosero» es la definición. GENIO + D (quinientos) + M (mil), «arruinado», da MENDIGO."
+ },
+ "ENVIO": {
+  "c": "Remesa: este, norte y contempló",
+  "d": "Remesa",
+  "w": "E+N+VIO",
+  "g": [
+   [
+    "este",
+    "E"
+   ],
+   [
+    "norte",
+    "N"
+   ],
+   [
+    "contempló",
+    "VIO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Remesa» es la definición. Este = E, norte = N, contempló = VIO: E + N + VIO = ENVÍO."
+ },
+ "PRINCIPIO": {
+  "c": "Comienzo: heredero sin final y luna de Júpiter",
+  "d": "Comienzo",
+  "w": "COL(PRINCIPE)+IO",
+  "g": [
+   [
+    "heredero",
+    "PRINCIPE"
+   ],
+   [
+    "luna de Júpiter",
+    "IO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Comienzo» es la definición. Heredero = PRÍNCIPE, «sin final» = PRINCIP; luna de Júpiter = ÍO: PRINCIP + IO = PRINCIPIO."
+ },
+ "MANI": {
+  "c": "Fruto seco que hay en Alemania",
+  "d": "Fruto seco",
+  "w": "HID(Alemania)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Fruto seco» es la definición. «que hay en» avisa de una palabra escondida: AleMANIa → MANÍ."
+ },
+ "CAÑA": {
+  "c": "Junco y cerveza pequeña",
+  "d": "Junco",
+  "w": "CAÑA",
+  "g": [
+   [
+    "cerveza pequeña",
+    "CAÑA"
+   ]
+  ],
+  "t": "doble",
+  "x": "Doble definición: «Junco» y «cerveza pequeña» (una caña) → CAÑA."
+ },
+ "ENVIAR": {
+  "c": "Mandar: venir a lo loco",
+  "d": "Mandar",
+  "w": "ANA(VENIR+A)",
+  "g": [
+   [
+    "venir",
+    "VENIR"
+   ],
+   [
+    "a",
+    "A"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Mandar» es la definición. VENIR + A, «lo loco» (revueltas), da ENVIAR."
+ },
+ "MATE": {
+  "c": "Sin brillo: el planeta rojo pierde al rey",
+  "d": "Sin brillo",
+  "w": "DEL(MARTE,R)",
+  "g": [
+   [
+    "el planeta rojo",
+    "MARTE"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Sin brillo» es la definición. El planeta rojo = MARTE, pierde la R (el rey): MATE. Y sí, en ajedrez el rey también cae en el mate."
+ },
+ "INVENTAR": {
+  "c": "Indio, transacción y rey: idear",
+  "d": "idear",
+  "w": "IN+VENTA+R",
+  "g": [
+   [
+    "Indio",
+    "IN"
+   ],
+   [
+    "transacción",
+    "VENTA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«idear» es la definición. Indio = IN (elemento químico), transacción = VENTA, rey = R: IN + VENTA + R = INVENTAR."
+ },
+ "OPOSICION": {
+  "c": "Resistencia: nada de postura",
+  "d": "Resistencia",
+  "w": "O+POSICION",
+  "g": [
+   [
+    "nada",
+    "O"
+   ],
+   [
+    "postura",
+    "POSICION"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Resistencia» es la definición. Nada = O (cero), postura = POSICIÓN: O + POSICIÓN = OPOSICIÓN."
+ },
+ "GESTION": {
+  "c": "Administración: signo con té, revuelto",
+  "d": "Administración",
+  "w": "ANA(SIGNO+TE)",
+  "g": [
+   [
+    "signo",
+    "SIGNO"
+   ],
+   [
+    "té",
+    "TE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Administración» es la definición. SIGNO + TÉ, «revuelto», da GESTIÓN."
+ },
+ "PELEA": {
+  "c": "Riña dentro de un golpe leal",
+  "d": "Riña",
+  "w": "HID(golpe leal)",
+  "g": [],
+  "t": "oculta",
+  "x": "«Riña» es la definición. «dentro de» avisa de una palabra escondida: golPE LEAl → PELEA."
+ },
+ "AIRE": {
+  "c": "Viento: cien metros cuadrados con uno dentro",
+  "d": "Viento",
+  "w": "IN(ARE,I)",
+  "g": [
+   [
+    "cien metros cuadrados",
+    "ARE"
+   ],
+   [
+    "uno",
+    "I"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Viento» es la definición. Cien metros cuadrados = un ARE (unidad de superficie), con I (uno) dentro: A(I)RE = AIRE."
+ },
+ "PAPA": {
+  "c": "Tubérculo andino con sede en Roma",
+  "d": "Tubérculo andino",
+  "w": "PAPA",
+  "g": [
+   [
+    "con sede en Roma",
+    "PAPA"
+   ]
+  ],
+  "t": "doble",
+  "x": "Doble definición: el «tubérculo andino» (la papa) y el que tiene «sede en Roma» (el Papa) → PAPA."
+ },
+ "METER": {
+  "c": "Introducir: perpetrar sin cobalto",
+  "d": "Introducir",
+  "w": "DEL(COMETER,CO)",
+  "g": [
+   [
+    "perpetrar",
+    "COMETER"
+   ],
+   [
+    "cobalto",
+    "CO"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Introducir» es la definición. Perpetrar = COMETER, sin CO (cobalto): METER."
+ },
+ "VASO": {
+  "c": "Recipiente: marcha al suroeste",
+  "d": "Recipiente",
+  "w": "VA+SO",
+  "g": [
+   [
+    "marcha",
+    "VA"
+   ],
+   [
+    "suroeste",
+    "SO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Recipiente» es la definición. Marcha = VA, suroeste = SO: VA + SO = VASO."
+ },
+ "SABIDURIA": {
+  "c": "Conocimiento de una subida por la ría, alborotada",
+  "d": "Conocimiento",
+  "w": "ANA(SUBIDA+RIA)",
+  "g": [
+   [
+    "subida",
+    "SUBIDA"
+   ],
+   [
+    "ría",
+    "RIA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Conocimiento» es la definición. SUBIDA + RÍA, «alborotada», da SABIDURÍA."
+ },
+ "EXITO": {
+  "c": "Triunfo: salida en inglés con cero",
+  "d": "Triunfo",
+  "w": "EXIT+O",
+  "g": [
+   [
+    "salida en inglés",
+    "EXIT"
+   ],
+   [
+    "cero",
+    "O"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Triunfo» es la definición. Salida en inglés = EXIT, cero = O: EXIT + O = ÉXITO."
+ },
+ "PIEDRA": {
+  "c": "Roca: pedir a gritos",
+  "d": "Roca",
+  "w": "ANA(PEDIR+A)",
+  "g": [
+   [
+    "pedir",
+    "PEDIR"
+   ],
+   [
+    "a",
+    "A"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Roca» es la definición. PEDIR + A, «gritos» (revueltas), da PIEDRA."
+ },
+ "CAOS": {
+  "c": "Desorden de ocas sueltas",
+  "d": "Desorden",
+  "w": "ANA(OCAS)",
+  "g": [
+   [
+    "ocas",
+    "OCAS"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Desorden» es la definición. OCAS, «sueltas», da CAOS."
+ },
+ "BENDICION": {
+  "c": "Gracia divina: bidón en el cine, volcado",
+  "d": "Gracia divina",
+  "w": "ANA(BIDON+CINE)",
+  "g": [
+   [
+    "bidón",
+    "BIDON"
+   ],
+   [
+    "cine",
+    "CINE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Gracia divina» es la definición. BIDÓN + CINE, «volcado», da BENDICIÓN."
+ },
+ "AMBICION": {
+  "c": "Codicia: dios egipcio que acoge una bicicleta",
+  "d": "Codicia",
+  "w": "IN(AMON,BICI)",
+  "g": [
+   [
+    "dios egipcio",
+    "AMON"
+   ],
+   [
+    "bicicleta",
+    "BICI"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Codicia» es la definición. El dios egipcio AMÓN acoge una BICI: AM(BICI)ON = AMBICIÓN."
+ },
+ "CRUCERO": {
+  "c": "Intersección con ro griega: viaje por mar",
+  "d": "viaje por mar",
+  "w": "CRUCE+RO",
+  "g": [
+   [
+    "Intersección",
+    "CRUCE"
+   ],
+   [
+    "ro",
+    "RO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«viaje por mar» es la definición. Intersección = CRUCE, y la letra griega RO: CRUCE + RO = CRUCERO."
+ },
+ "SUTIL": {
+  "c": "Fino: azufre que sirve",
+  "d": "Fino",
+  "w": "S+UTIL",
+  "g": [
+   [
+    "azufre",
+    "S"
+   ],
+   [
+    "que sirve",
+    "UTIL"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Fino» es la definición. Azufre = S, que sirve = ÚTIL: S + ÚTIL = SUTIL."
+ },
+ "GOLFO": {
+  "c": "Pillo: deporte del hoyo y nada",
+  "d": "Pillo",
+  "w": "GOLF+O",
+  "g": [
+   [
+    "deporte del hoyo",
+    "GOLF"
+   ],
+   [
+    "nada",
+    "O"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Pillo» es la definición (no el accidente geográfico). Deporte del hoyo = GOLF, nada = O: GOLF + O = GOLFO."
+ },
+ "ABORTAR": {
+  "c": "Cancelar la misión: robar tantalio, chapuceramente",
+  "d": "Cancelar la misión",
+  "w": "ANA(ROBAR+TA)",
+  "g": [
+   [
+    "robar",
+    "ROBAR"
+   ],
+   [
+    "tantalio",
+    "TA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Cancelar la misión» es la definición. ROBAR + TA (tantalio), hecho «chapuceramente» (revuelto), da ABORTAR."
+ },
+ "LATIDO": {
+  "c": "Pulsación: flanco que encierra titanio",
+  "d": "Pulsación",
+  "w": "IN(LADO,TI)",
+  "g": [
+   [
+    "flanco",
+    "LADO"
+   ],
+   [
+    "titanio",
+    "TI"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Pulsación» es la definición. Flanco = LADO, que encierra TI (titanio): LA(TI)DO = LATIDO."
+ },
+ "VENUS": {
+  "c": "Lucero del alba: contemplas con letra griega dentro",
+  "d": "Lucero del alba",
+  "w": "IN(VES,NU)",
+  "g": [
+   [
+    "contemplas",
+    "VES"
+   ],
+   [
+    "letra griega",
+    "NU"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Lucero del alba» es la definición (el planeta Venus). Contemplas = VES, con una letra griega dentro, NU: VE(NU)S = VENUS."
+ },
+ "MONUMENTO": {
+  "c": "Hito conmemorativo: tomo y numen, revueltos",
+  "d": "Hito conmemorativo",
+  "w": "ANA(TOMO+NUMEN)",
+  "g": [
+   [
+    "tomo",
+    "TOMO"
+   ],
+   [
+    "numen",
+    "NUMEN"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Hito conmemorativo» es la definición. TOMO + NUMEN (una deidad), «revueltos», dan MONUMENTO."
+ },
+ "ALTAR": {
+  "c": "Ara: brincar sin santo",
+  "d": "Ara",
+  "w": "DEL(SALTAR,S)",
+  "g": [
+   [
+    "brincar",
+    "SALTAR"
+   ],
+   [
+    "santo",
+    "S"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Ara» es la definición. Brincar = SALTAR, sin S (santo): ALTAR. Un altar sin santo, qué cosas."
+ },
+ "TARTA": {
+  "c": "Pastel: defecto que guarda una torre",
+  "d": "Pastel",
+  "w": "IN(TARA,T)",
+  "g": [
+   [
+    "defecto",
+    "TARA"
+   ],
+   [
+    "torre",
+    "T"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Pastel» es la definición. Defecto = TARA, que guarda T (una torre, en ajedrez): TAR(T)A = TARTA."
+ },
+ "TARDAR": {
+  "c": "Demorarse: tonelada de argón que regalar",
+  "d": "Demorarse",
+  "w": "T+AR+DAR",
+  "g": [
+   [
+    "tonelada",
+    "T"
+   ],
+   [
+    "argón",
+    "AR"
+   ],
+   [
+    "regalar",
+    "DAR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Demorarse» es la definición. Tonelada = T, argón = AR, regalar = DAR: T + AR + DAR = TARDAR."
+ },
+ "BATIDO": {
+  "c": "Bario, torre, ausente: bebida espesa",
+  "d": "bebida espesa",
+  "w": "BA+T+IDO",
+  "g": [
+   [
+    "Bario",
+    "BA"
+   ],
+   [
+    "torre",
+    "T"
+   ],
+   [
+    "ausente",
+    "IDO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«bebida espesa» es la definición. Bario = BA, torre = T (ajedrez), ausente = IDO (estar ido): BA + T + IDO = BATIDO."
+ },
+ "MONITOR": {
+  "c": "Instructor de esquí: máquina que acoge níquel",
+  "d": "Instructor de esquí",
+  "w": "IN(MOTOR,NI)",
+  "g": [
+   [
+    "máquina",
+    "MOTOR"
+   ],
+   [
+    "níquel",
+    "NI"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Instructor de esquí» es la definición (no la pantalla). Máquina = MOTOR, que acoge NI (níquel): MO(NI)TOR = MONITOR."
+ },
+ "SUFRIR": {
+  "c": "Padecer: fruir con azufre, retorcido",
+  "d": "Padecer",
+  "w": "ANA(FRUIR+S)",
+  "g": [
+   [
+    "fruir",
+    "FRUIR"
+   ],
+   [
+    "azufre",
+    "S"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Padecer» es la definición. FRUIR (disfrutar, lo contrario) + S (azufre), «retorcido», da SUFRIR."
+ },
+ "VAGON": {
+  "c": "Holgazán con nitrógeno: va enganchado al tren",
+  "d": "va enganchado al tren",
+  "w": "VAGO+N",
+  "g": [
+   [
+    "Holgazán",
+    "VAGO"
+   ],
+   [
+    "nitrógeno",
+    "N"
+   ]
+  ],
+  "t": "charada",
+  "x": "«va enganchado al tren» es la definición. Holgazán = VAGO, nitrógeno = N: VAGO + N = VAGÓN."
+ },
+ "FALLO": {
+  "c": "Equivocación: agencia alimentaria de la ONU con dos cincuentas dentro",
+  "d": "Equivocación",
+  "w": "IN(FAO,L+L)",
+  "g": [
+   [
+    "agencia alimentaria de la ONU",
+    "FAO"
+   ],
+   [
+    "cincuentas",
+    "L"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Equivocación» es la definición. La agencia alimentaria de la ONU = FAO, con dos cincuentas (L y L, en romanos) dentro: FA(LL)O = FALLO."
+ },
+ "ALCE": {
+  "c": "Cérvido nórdico: aluminio y cerio",
+  "d": "Cérvido nórdico",
+  "w": "AL+CE",
+  "g": [
+   [
+    "aluminio",
+    "AL"
+   ],
+   [
+    "cerio",
+    "CE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Cérvido nórdico» es la definición. Aluminio = AL, cerio = CE: AL + CE = ALCE."
+ },
+ "CARPA": {
+  "c": "Toldo de circo: estrato con rey dentro",
+  "d": "Toldo de circo",
+  "w": "IN(CAPA,R)",
+  "g": [
+   [
+    "estrato",
+    "CAPA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Toldo de circo» es la definición (no el pez). Estrato = CAPA, con R (rey) dentro: CA(R)PA = CARPA."
+ },
+ "RESPIRAR": {
+  "c": "Tomar aire: aparato de UCI sin nota",
+  "d": "Tomar aire",
+  "w": "DEL(RESPIRADOR,DO)",
+  "g": [
+   [
+    "aparato de UCI",
+    "RESPIRADOR"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Tomar aire» es la definición. Aparato de UCI = RESPIRADOR, sin DO (nota): RESPIRAR."
+ },
+ "BRONCEADO": {
+  "c": "Moreno: tercer puesto, alfil y nota",
+  "d": "Moreno",
+  "w": "BRONCE+A+DO",
+  "g": [
+   [
+    "tercer puesto",
+    "BRONCE"
+   ],
+   [
+    "alfil",
+    "A"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Moreno» es la definición. Tercer puesto = BRONCE (la medalla), alfil = A, nota = DO: BRONCE + A + DO = BRONCEADO."
+ },
+ "ENIGMA": {
+  "c": "Misterio: imagen distorsionada",
+  "d": "Misterio",
+  "w": "ANA(IMAGEN)",
+  "g": [
+   [
+    "imagen",
+    "IMAGEN"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Misterio» es la definición. IMAGEN, «distorsionada», da ENIGMA."
+ },
+ "CARAY": {
+  "c": "¡Rayos! Rostro con itrio",
+  "d": "¡Rayos!",
+  "w": "CARA+Y",
+  "g": [
+   [
+    "Rostro",
+    "CARA"
+   ],
+   [
+    "itrio",
+    "Y"
+   ]
+  ],
+  "t": "charada",
+  "x": "«¡Rayos!» es la definición. Rostro = CARA, itrio = Y: CARA + Y = ¡CARAY!"
+ },
+ "SOLIDO": {
+  "c": "Consistente: nota que se ha ido",
+  "d": "Consistente",
+  "w": "SOL+IDO",
+  "g": [
+   [
+    "nota",
+    "SOL"
+   ],
+   [
+    "que se ha ido",
+    "IDO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Consistente» es la definición. Nota = SOL, que se ha ido = IDO: SOL + IDO = SÓLIDO."
+ },
+ "FASE": {
+  "c": "Etapa: nota con selenio",
+  "d": "Etapa",
+  "w": "FA+SE",
+  "g": [
+   [
+    "nota",
+    "FA"
+   ],
+   [
+    "selenio",
+    "SE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Etapa» es la definición. Nota = FA, selenio = SE: FA + SE = FASE."
+ },
+ "CUERVO": {
+  "c": "Ave de Poe: piel curtida con cinco dentro",
+  "d": "Ave de Poe",
+  "w": "IN(CUERO,V)",
+  "g": [
+   [
+    "piel curtida",
+    "CUERO"
+   ],
+   [
+    "cinco",
+    "V"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Ave de Poe» es la definición (su poema El cuervo). Piel curtida = CUERO, con V (cinco) dentro: CUER(V)O = CUERVO."
+ },
+ "ORGANISMO": {
+  "c": "Ser vivo: instrumento de iglesia sin final y doctrina",
+  "d": "Ser vivo",
+  "w": "COL(ORGANO)+ISMO",
+  "g": [
+   [
+    "instrumento de iglesia",
+    "ORGANO"
+   ],
+   [
+    "doctrina",
+    "ISMO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Ser vivo» es la definición. Instrumento de iglesia = ÓRGANO, «sin final» = ORGAN; doctrina = ISMO: ORGAN + ISMO = ORGANISMO."
+ },
+ "OCEANO": {
+  "c": "Mar inmenso: ¡ea, cono a la deriva!",
+  "d": "Mar inmenso",
+  "w": "ANA(EA+CONO)",
+  "g": [
+   [
+    "ea",
+    "EA"
+   ],
+   [
+    "cono",
+    "CONO"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Mar inmenso» es la definición. ¡EA! + CONO, «a la deriva», da OCÉANO."
+ },
+ "CAZA": {
+  "c": "Montería: testa sin berilio",
+  "d": "Montería",
+  "w": "DEL(CABEZA,BE)",
+  "g": [
+   [
+    "testa",
+    "CABEZA"
+   ],
+   [
+    "berilio",
+    "BE"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Montería» es la definición. Testa = CABEZA, sin BE (berilio): CAZA."
+ },
+ "CASERO": {
+  "c": "Hogareño: rosco con arsénico dentro",
+  "d": "Hogareño",
+  "w": "IN(CERO,AS)",
+  "g": [
+   [
+    "rosco",
+    "CERO"
+   ],
+   [
+    "arsénico",
+    "AS"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Hogareño» es la definición. Rosco = CERO, con AS (arsénico) dentro: C(AS)ERO = CASERO."
+ },
+ "MARIA": {
+  "c": "Virgen de mi propiedad con argón dentro",
+  "d": "Virgen",
+  "w": "IN(MIA,AR)",
+  "g": [
+   [
+    "de mi propiedad",
+    "MIA"
+   ],
+   [
+    "argón",
+    "AR"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Virgen» es la definición. De mi propiedad = MÍA, con AR (argón) dentro: M(AR)IA = MARÍA."
+ },
+ "FALLECIDO": {
+  "c": "Difunto: caldo fiel, removido",
+  "d": "Difunto",
+  "w": "ANA(CALDO+FIEL)",
+  "g": [
+   [
+    "caldo",
+    "CALDO"
+   ],
+   [
+    "fiel",
+    "FIEL"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Difunto» es la definición. CALDO + FIEL, «removido», da FALLECIDO."
+ },
+ "DICHA": {
+  "c": "Felicidad: jornada que acoge a Suiza",
+  "d": "Felicidad",
+  "w": "IN(DIA,CH)",
+  "g": [
+   [
+    "jornada",
+    "DIA"
+   ],
+   [
+    "Suiza",
+    "CH"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Felicidad» es la definición. Jornada = DÍA, que acoge CH (el código de Suiza): DI(CH)A = DICHA."
+ },
+ "BROCHE": {
+  "c": "Alfiler: bromo, nada y Guevara",
+  "d": "Alfiler",
+  "w": "BR+O+CHE",
+  "g": [
+   [
+    "bromo",
+    "BR"
+   ],
+   [
+    "nada",
+    "O"
+   ],
+   [
+    "Guevara",
+    "CHE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Alfiler» es la definición. Bromo = BR, nada = O, Guevara = el CHE: BR + O + CHE = BROCHE."
+ },
+ "BORRA": {
+  "c": "Pelusa: difusa sin osmio",
+  "d": "Pelusa",
+  "w": "DEL(BORROSA,OS)",
+  "g": [
+   [
+    "difusa",
+    "BORROSA"
+   ],
+   [
+    "osmio",
+    "OS"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Pelusa» es la definición. Difusa = BORROSA, sin OS (osmio): BORRA."
+ },
+ "PATADA": {
+  "c": "Coz: pierna de mesa, quinientos y alfil",
+  "d": "Coz",
+  "w": "PATA+D+A",
+  "g": [
+   [
+    "pierna de mesa",
+    "PATA"
+   ],
+   [
+    "quinientos",
+    "D"
+   ],
+   [
+    "alfil",
+    "A"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Coz» es la definición. Pierna de mesa = PATA, quinientos = D (romano), alfil = A: PATA + D + A = PATADA."
+ },
+ "CUERDA": {
+  "c": "Soga: evoca sin renio",
+  "d": "Soga",
+  "w": "DEL(RECUERDA,RE)",
+  "g": [
+   [
+    "evoca",
+    "RECUERDA"
+   ],
+   [
+    "renio",
+    "RE"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Soga» es la definición. Evoca = RECUERDA, sin RE (renio): CUERDA."
+ },
+ "OBISPO": {
+  "c": "Prelado: río siberiano, Islandia y río italiano",
+  "d": "Prelado",
+  "w": "OB+IS+PO",
+  "g": [
+   [
+    "río siberiano",
+    "OB"
+   ],
+   [
+    "Islandia",
+    "IS"
+   ],
+   [
+    "río italiano",
+    "PO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Prelado» es la definición. Río siberiano = OB, Islandia = IS (su código), río italiano = PO: OB + IS + PO = OBISPO."
+ },
+ "ABISMO": {
+  "c": "Precipicio: ambos con uno, despeñados",
+  "d": "Precipicio",
+  "w": "ANA(AMBOS+I)",
+  "g": [
+   [
+    "ambos",
+    "AMBOS"
+   ],
+   [
+    "uno",
+    "I"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Precipicio» es la definición. AMBOS + I (uno), «despeñados», dan ABISMO."
+ },
+ "FRITO": {
+  "c": "Harto: helado que guarda una torre",
+  "d": "Harto",
+  "w": "IN(FRIO,T)",
+  "g": [
+   [
+    "helado",
+    "FRIO"
+   ],
+   [
+    "torre",
+    "T"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Harto» es la definición (estar frito). Helado = FRÍO, que guarda T (una torre): FRI(T)O = FRITO."
+ },
+ "PIEZA": {
+  "c": "Componente: extremidad y Sudáfrica",
+  "d": "Componente",
+  "w": "PIE+ZA",
+  "g": [
+   [
+    "extremidad",
+    "PIE"
+   ],
+   [
+    "Sudáfrica",
+    "ZA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Componente» es la definición. Extremidad = PIE, Sudáfrica = ZA (su código de país): PIE + ZA = PIEZA."
+ },
+ "LIGAR": {
+  "c": "Seducir: forzar sin río siberiano",
+  "d": "Seducir",
+  "w": "DEL(OBLIGAR,OB)",
+  "g": [
+   [
+    "forzar",
+    "OBLIGAR"
+   ],
+   [
+    "río siberiano",
+    "OB"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Seducir» es la definición. Forzar = OBLIGAR, sin OB (el río siberiano): LIGAR."
+ },
+ "MARINA": {
+  "c": "Armada: océano, yodo y sodio",
+  "d": "Armada",
+  "w": "MAR+I+NA",
+  "g": [
+   [
+    "océano",
+    "MAR"
+   ],
+   [
+    "yodo",
+    "I"
+   ],
+   [
+    "sodio",
+    "NA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Armada» es la definición. Océano = MAR, yodo = I, sodio = NA: MAR + I + NA = MARINA."
+ },
+ "CONSERVAR": {
+  "c": "Mantener: tradicionalista sin nota",
+  "d": "Mantener",
+  "w": "DEL(CONSERVADOR,DO)",
+  "g": [
+   [
+    "tradicionalista",
+    "CONSERVADOR"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Mantener» es la definición. Tradicionalista = CONSERVADOR, sin DO (nota): CONSERVAR."
+ },
+ "NARIZ": {
+  "c": "Apéndice facial: sodio y arroz en francés",
+  "d": "Apéndice facial",
+  "w": "NA+RIZ",
+  "g": [
+   [
+    "sodio",
+    "NA"
+   ],
+   [
+    "arroz en francés",
+    "RIZ"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Apéndice facial» es la definición. Sodio = NA, arroz en francés = RIZ: NA + RIZ = NARIZ."
+ },
+ "NANA": {
+  "c": "Canción de cuna: sodio por partida doble",
+  "d": "Canción de cuna",
+  "w": "NA+NA",
+  "g": [
+   [
+    "sodio",
+    "NA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Canción de cuna» es la definición. Sodio = NA, dos veces: NA + NA = NANA."
+ },
+ "RECIENTE": {
+  "c": "Fresco: hace poco, con telurio",
+  "d": "Fresco",
+  "w": "RECIEN+TE",
+  "g": [
+   [
+    "hace poco",
+    "RECIEN"
+   ],
+   [
+    "telurio",
+    "TE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Fresco» es la definición. Hace poco = RECIÉN, telurio = TE: RECIÉN + TE = RECIENTE."
+ },
+ "COLMO": {
+  "c": "El no va más: repollo con molibdeno",
+  "d": "El no va más",
+  "w": "COL+MO",
+  "g": [
+   [
+    "repollo",
+    "COL"
+   ],
+   [
+    "molibdeno",
+    "MO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«El no va más» es la definición. Repollo = COL, molibdeno = MO: COL + MO = COLMO."
+ },
+ "PILA": {
+  "c": "Batería: número irracional y nota",
+  "d": "Batería",
+  "w": "PI+LA",
+  "g": [
+   [
+    "número irracional",
+    "PI"
+   ],
+   [
+    "nota",
+    "LA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Batería» es la definición. Número irracional = PI, nota = LA: PI + LA = PILA."
+ },
+ "CAUSAR": {
+  "c": "Provocar: calcio y emplear",
+  "d": "Provocar",
+  "w": "CA+USAR",
+  "g": [
+   [
+    "calcio",
+    "CA"
+   ],
+   [
+    "emplear",
+    "USAR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Provocar» es la definición. Calcio = CA, emplear = USAR: CA + USAR = CAUSAR."
+ },
+ "ARROGANTE": {
+  "c": "Soberbio: garante con ro griega, trastornado",
+  "d": "Soberbio",
+  "w": "ANA(GARANTE+RO)",
+  "g": [
+   [
+    "garante",
+    "GARANTE"
+   ],
+   [
+    "ro",
+    "RO"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Soberbio» es la definición. GARANTE + RO (la letra griega), «trastornado», da ARROGANTE."
+ },
+ "PANEL": {
+  "c": "Tablero: el de cada día, este y cincuenta",
+  "d": "Tablero",
+  "w": "PAN+E+L",
+  "g": [
+   [
+    "el de cada día",
+    "PAN"
+   ],
+   [
+    "este",
+    "E"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Tablero» es la definición. El de cada día = el PAN (del padrenuestro), este = E, cincuenta = L: PAN + E + L = PANEL."
+ },
+ "ABRA": {
+  "c": "Ensenada: existirá sin hidrógeno",
+  "d": "Ensenada",
+  "w": "DEL(HABRA,H)",
+  "g": [
+   [
+    "existirá",
+    "HABRA"
+   ],
+   [
+    "hidrógeno",
+    "H"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Ensenada» es la definición. Existirá = HABRÁ, sin H (hidrógeno): ABRA."
+ },
+ "HORCA": {
+  "c": "Patíbulo: sesenta minutos que acogen un caballo",
+  "d": "Patíbulo",
+  "w": "IN(HORA,C)",
+  "g": [
+   [
+    "sesenta minutos",
+    "HORA"
+   ],
+   [
+    "caballo",
+    "C"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Patíbulo» es la definición. Sesenta minutos = HORA, que acogen C (un caballo, en ajedrez): HOR(C)A = HORCA."
+ },
+ "PAÑAL": {
+  "c": "Prenda del bebé: tela sin final con aluminio",
+  "d": "Prenda del bebé",
+  "w": "COL(PAÑO)+AL",
+  "g": [
+   [
+    "tela",
+    "PAÑO"
+   ],
+   [
+    "aluminio",
+    "AL"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Prenda del bebé» es la definición. Tela = PAÑO, «sin final» = PAÑ; aluminio = AL: PAÑ + AL = PAÑAL."
+ },
+ "RASTRO": {
+  "c": "Mercadillo madrileño: rey y estrella",
+  "d": "Mercadillo madrileño",
+  "w": "R+ASTRO",
+  "g": [
+   [
+    "rey",
+    "R"
+   ],
+   [
+    "estrella",
+    "ASTRO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Mercadillo madrileño» es la definición (el Rastro). Rey = R, estrella = ASTRO: R + ASTRO = RASTRO."
+ },
+ "APELACION": {
+  "c": "Recurso judicial: pelícano a la deriva",
+  "d": "Recurso judicial",
+  "w": "ANA(PELICANO+A)",
+  "g": [
+   [
+    "pelícano",
+    "PELICANO"
+   ],
+   [
+    "a",
+    "A"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Recurso judicial» es la definición. PELÍCANO + A, «la deriva» (revueltas), da APELACIÓN."
+ },
+ "ATROZ": {
+  "c": "Espantoso: astato, rey y una onza",
+  "d": "Espantoso",
+  "w": "AT+R+OZ",
+  "g": [
+   [
+    "astato",
+    "AT"
+   ],
+   [
+    "rey",
+    "R"
+   ],
+   [
+    "onza",
+    "OZ"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Espantoso» es la definición. Astato = AT, rey = R, onza = OZ (su abreviatura): AT + R + OZ = ATROZ."
+ },
+ "ATLETA": {
+  "c": "Deportista: lata con extraterrestre, abollada",
+  "d": "Deportista",
+  "w": "ANA(LATA+ET)",
+  "g": [
+   [
+    "lata",
+    "LATA"
+   ],
+   [
+    "extraterrestre",
+    "ET"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Deportista» es la definición. LATA + ET (el extraterrestre), «abollada», da ATLETA."
+ },
+ "COMPRA": {
+  "c": "Adquisición: letargo profundo que acoge a Puerto Rico",
+  "d": "Adquisición",
+  "w": "IN(COMA,PR)",
+  "g": [
+   [
+    "letargo profundo",
+    "COMA"
+   ],
+   [
+    "Puerto Rico",
+    "PR"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Adquisición» es la definición. Letargo profundo = COMA, que acoge PR (el código de Puerto Rico): COM(PR)A = COMPRA."
+ },
+ "JARRON": {
+  "c": "Florero: Japón, argón y licor caribeño",
+  "d": "Florero",
+  "w": "J+AR+RON",
+  "g": [
+   [
+    "Japón",
+    "J"
+   ],
+   [
+    "argón",
+    "AR"
+   ],
+   [
+    "licor caribeño",
+    "RON"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Florero» es la definición. Japón = J, argón = AR, licor caribeño = RON: J + AR + RON = JARRÓN."
+ },
+ "CRUCE": {
+  "c": "Intersección: viaje por mar sin letra griega",
+  "d": "Intersección",
+  "w": "DEL(CRUCERO,RO)",
+  "g": [
+   [
+    "viaje por mar",
+    "CRUCERO"
+   ],
+   [
+    "letra griega",
+    "RO"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Intersección» es la definición. Viaje por mar = CRUCERO, sin RO (letra griega): CRUCE."
+ },
+ "PARED": {
+  "c": "Muro: que detenga a quinientos",
+  "d": "Muro",
+  "w": "PARE+D",
+  "g": [
+   [
+    "que detenga",
+    "PARE"
+   ],
+   [
+    "quinientos",
+    "D"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Muro» es la definición. Que detenga = PARE, quinientos = D (romano): PARE + D = PARED."
+ },
+ "LIZA": {
+  "c": "Contienda: seguro sin río italiano",
+  "d": "Contienda",
+  "w": "DEL(POLIZA,PO)",
+  "g": [
+   [
+    "seguro",
+    "POLIZA"
+   ],
+   [
+    "río italiano",
+    "PO"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Contienda» es la definición (entrar en liza). Seguro = PÓLIZA, sin PO (el río italiano): LIZA."
+ },
+ "CHILE": {
+  "c": "Guindilla: goma de mascar sin cien",
+  "d": "Guindilla",
+  "w": "DEL(CHICLE,C)",
+  "g": [
+   [
+    "goma de mascar",
+    "CHICLE"
+   ],
+   [
+    "cien",
+    "C"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Guindilla» es la definición (el chile, no el país). Goma de mascar = CHICLE, sin C (cien): CHILE."
+ },
+ "PUJA": {
+  "c": "Oferta en la subasta: plutonio con una risa",
+  "d": "Oferta en la subasta",
+  "w": "PU+JA",
+  "g": [
+   [
+    "plutonio",
+    "PU"
+   ],
+   [
+    "una risa",
+    "JA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Oferta en la subasta» es la definición. Plutonio = PU, una risa = JA: PU + JA = PUJA."
+ },
+ "FREGADERO": {
+  "c": "Pila de cocina: derroga fe, enloquecido",
+  "d": "Pila de cocina",
+  "w": "ANA(DERROGA+FE)",
+  "g": [
+   [
+    "derroga",
+    "DERROGA"
+   ],
+   [
+    "fe",
+    "FE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Pila de cocina» es la definición. DERROGA + FE, «enloquecido», da FREGADERO."
+ },
+ "TITO": {
+  "c": "Mariscal yugoslavo: vino rojo sin norte",
+  "d": "Mariscal yugoslavo",
+  "w": "DEL(TINTO,N)",
+  "g": [
+   [
+    "vino rojo",
+    "TINTO"
+   ],
+   [
+    "norte",
+    "N"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Mariscal yugoslavo» es la definición (Josip Broz, Tito). Vino rojo = TINTO, sin N (norte): TITO."
+ },
+ "HARINA": {
+  "c": "Polvo de trigo: realizaría con norte dentro",
+  "d": "Polvo de trigo",
+  "w": "IN(HARIA,N)",
+  "g": [
+   [
+    "realizaría",
+    "HARIA"
+   ],
+   [
+    "norte",
+    "N"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Polvo de trigo» es la definición. Realizaría = HARÍA, con N (norte) dentro: HARI(N)A = HARINA."
+ },
+ "TORPE": {
+  "c": "Patoso: proyectil submarino sin nota",
+  "d": "Patoso",
+  "w": "DEL(TORPEDO,DO)",
+  "g": [
+   [
+    "proyectil submarino",
+    "TORPEDO"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Patoso» es la definición. Proyectil submarino = TORPEDO, sin DO (nota): TORPE."
+ },
+ "SIGNO": {
+  "c": "Símbolo: destino que guarda un gramo",
+  "d": "Símbolo",
+  "w": "IN(SINO,G)",
+  "g": [
+   [
+    "destino",
+    "SINO"
+   ],
+   [
+    "gramo",
+    "G"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Símbolo» es la definición. Destino = SINO, que guarda G (un gramo): SI(G)NO = SIGNO."
+ },
+ "ALERGIA": {
+  "c": "Hipersensibilidad: galería en ruinas",
+  "d": "Hipersensibilidad",
+  "w": "ANA(GALERIA)",
+  "g": [
+   [
+    "galería",
+    "GALERIA"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Hipersensibilidad» es la definición. GALERÍA, «en ruinas», da ALERGIA."
+ },
+ "EVALUAR": {
+  "c": "Tasar: la primera mujer, lutecio y argón",
+  "d": "Tasar",
+  "w": "EVA+LU+AR",
+  "g": [
+   [
+    "la primera mujer",
+    "EVA"
+   ],
+   [
+    "lutecio",
+    "LU"
+   ],
+   [
+    "argón",
+    "AR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Tasar» es la definición. La primera mujer = EVA, lutecio = LU, argón = AR: EVA + LU + AR = EVALUAR."
+ },
+ "CUESTA": {
+  "c": "Pendiente: cobre y la presente",
+  "d": "Pendiente",
+  "w": "CU+ESTA",
+  "g": [
+   [
+    "cobre",
+    "CU"
+   ],
+   [
+    "la presente",
+    "ESTA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Pendiente» es la definición. Cobre = CU, la presente = ESTA: CU + ESTA = CUESTA."
+ },
+ "NORMA": {
+  "c": "Regla: corriente sin cincuenta",
+  "d": "Regla",
+  "w": "DEL(NORMAL,L)",
+  "g": [
+   [
+    "corriente",
+    "NORMAL"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Regla» es la definición. Corriente = NORMAL, sin L (cincuenta): NORMA."
+ },
+ "DATA": {
+  "c": "Fecha: quinientos amarra",
+  "d": "Fecha",
+  "w": "D+ATA",
+  "g": [
+   [
+    "quinientos",
+    "D"
+   ],
+   [
+    "amarra",
+    "ATA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Fecha» es la definición. Quinientos = D (romano), amarra = ATA: D + ATA = DATA."
+ },
+ "RECESO": {
+  "c": "Pausa: nota, cien y aquello",
+  "d": "Pausa",
+  "w": "RE+C+ESO",
+  "g": [
+   [
+    "nota",
+    "RE"
+   ],
+   [
+    "cien",
+    "C"
+   ],
+   [
+    "aquello",
+    "ESO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Pausa» es la definición. Nota = RE, cien = C, aquello = ESO: RE + C + ESO = RECESO."
+ },
+ "ORBITA": {
+  "c": "Trayectoria: abrió la torre, descontrolado",
+  "d": "Trayectoria",
+  "w": "ANA(ABRIO+T)",
+  "g": [
+   [
+    "abrió",
+    "ABRIO"
+   ],
+   [
+    "torre",
+    "T"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Trayectoria» es la definición. ABRIÓ + T (la torre), «descontrolado», da ÓRBITA."
+ },
+ "REDUCCION": {
+  "c": "Rebaja: conducir al este haciendo eses",
+  "d": "Rebaja",
+  "w": "ANA(CONDUCIR+E)",
+  "g": [
+   [
+    "conducir",
+    "CONDUCIR"
+   ],
+   [
+    "este",
+    "E"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Rebaja» es la definición. CONDUCIR + E (este), «haciendo eses», da REDUCCIÓN."
+ },
+ "CHAO": {
+  "c": "Adiós: cobalto que acoge una hectárea",
+  "d": "Adiós",
+  "w": "IN(CO,HA)",
+  "g": [
+   [
+    "cobalto",
+    "CO"
+   ],
+   [
+    "hectárea",
+    "HA"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Adiós» es la definición. Cobalto = CO, que acoge HA (una hectárea): C(HA)O = CHAO."
+ },
+ "APAGADO": {
+  "c": "Mortecino: alfil abonado",
+  "d": "Mortecino",
+  "w": "A+PAGADO",
+  "g": [
+   [
+    "alfil",
+    "A"
+   ],
+   [
+    "abonado",
+    "PAGADO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Mortecino» es la definición. Alfil = A, abonado = PAGADO: A + PAGADO = APAGADO."
+ },
+ "ARIA": {
+  "c": "Pieza de ópera: entregaría sin quinientos",
+  "d": "Pieza de ópera",
+  "w": "DEL(DARIA,D)",
+  "g": [
+   [
+    "entregaría",
+    "DARIA"
+   ],
+   [
+    "quinientos",
+    "D"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Pieza de ópera» es la definición. Entregaría = DARÍA, sin D (quinientos): ARIA."
+ },
+ "VENCER": {
+  "c": "Derrotar: acude, cerio y rey",
+  "d": "Derrotar",
+  "w": "VEN+CE+R",
+  "g": [
+   [
+    "acude",
+    "VEN"
+   ],
+   [
+    "cerio",
+    "CE"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Derrotar» es la definición. Acude = VEN, cerio = CE, rey = R: VEN + CE + R = VENCER."
+ },
+ "USUAL": {
+  "c": "Corriente: raro sin indio",
+  "d": "Corriente",
+  "w": "DEL(INUSUAL,IN)",
+  "g": [
+   [
+    "raro",
+    "INUSUAL"
+   ],
+   [
+    "indio",
+    "IN"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Corriente» es la definición. Raro = INUSUAL, sin IN (indio): USUAL. Lo raro, sin el indio, se vuelve corriente."
+ },
+ "ESTADIO": {
+  "c": "Campo de fútbol: nación con yodo dentro",
+  "d": "Campo de fútbol",
+  "w": "IN(ESTADO,I)",
+  "g": [
+   [
+    "nación",
+    "ESTADO"
+   ],
+   [
+    "yodo",
+    "I"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Campo de fútbol» es la definición. Nación = ESTADO, con I (yodo) dentro: ESTAD(I)O = ESTADIO."
+ },
+ "GRITO": {
+  "c": "Alarido: gramo y ceremonia",
+  "d": "Alarido",
+  "w": "G+RITO",
+  "g": [
+   [
+    "gramo",
+    "G"
+   ],
+   [
+    "ceremonia",
+    "RITO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Alarido» es la definición. Gramo = G, ceremonia = RITO: G + RITO = GRITO."
+ },
+ "PROCESAR": {
+  "c": "Juzgar: a favor de un emperador romano",
+  "d": "Juzgar",
+  "w": "PRO+CESAR",
+  "g": [
+   [
+    "a favor de",
+    "PRO"
+   ],
+   [
+    "emperador romano",
+    "CESAR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Juzgar» es la definición. A favor de = PRO, emperador romano = CÉSAR: PRO + CÉSAR = PROCESAR."
+ },
+ "FLORA": {
+  "c": "Vegetación: flúor, cincuenta y reza",
+  "d": "Vegetación",
+  "w": "F+L+ORA",
+  "g": [
+   [
+    "flúor",
+    "F"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ],
+   [
+    "reza",
+    "ORA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Vegetación» es la definición. Flúor = F, cincuenta = L, reza = ORA: F + L + ORA = FLORA."
+ },
+ "RECETA": {
+  "c": "Prescripción: línea derecha con este dentro",
+  "d": "Prescripción",
+  "w": "IN(RECTA,E)",
+  "g": [
+   [
+    "línea derecha",
+    "RECTA"
+   ],
+   [
+    "este",
+    "E"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Prescripción» es la definición. Línea derecha = RECTA, con E (este) dentro: REC(E)TA = RECETA."
+ },
+ "FLACO": {
+  "c": "Enjuto: costado sin norte",
+  "d": "Enjuto",
+  "w": "DEL(FLANCO,N)",
+  "g": [
+   [
+    "costado",
+    "FLANCO"
+   ],
+   [
+    "norte",
+    "N"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Enjuto» es la definición. Costado = FLANCO, sin N (norte): FLACO."
+ },
+ "ANALISIS": {
+  "c": "Estudio: nombre capicúa, cincuenta y diosa egipcia",
+  "d": "Estudio",
+  "w": "ANA+L+ISIS",
+  "g": [
+   [
+    "nombre capicúa",
+    "ANA"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ],
+   [
+    "diosa egipcia",
+    "ISIS"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Estudio» es la definición. Un nombre capicúa = ANA, cincuenta = L, diosa egipcia = ISIS: ANA + L + ISIS = ANÁLISIS."
+ },
+ "DOCTORADO": {
+  "c": "Máximo grado: médico, alfil y nota",
+  "d": "Máximo grado",
+  "w": "DOCTOR+A+DO",
+  "g": [
+   [
+    "médico",
+    "DOCTOR"
+   ],
+   [
+    "alfil",
+    "A"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Máximo grado» es la definición. Médico = DOCTOR, alfil = A, nota = DO: DOCTOR + A + DO = DOCTORADO."
+ },
+ "ENTERADO": {
+  "c": "Al tanto: completa con nota",
+  "d": "Al tanto",
+  "w": "ENTERA+DO",
+  "g": [
+   [
+    "completa",
+    "ENTERA"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Al tanto» es la definición. Completa = ENTERA, nota = DO: ENTERA + DO = ENTERADO."
+ },
+ "HADA": {
+  "c": "Ser mágico: hectárea que entrega",
+  "d": "Ser mágico",
+  "w": "HA+DA",
+  "g": [
+   [
+    "hectárea",
+    "HA"
+   ],
+   [
+    "entrega",
+    "DA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Ser mágico» es la definición. Hectárea = HA, entrega = DA: HA + DA = HADA."
+ },
+ "MANUAL": {
+  "c": "Hecho a mano: mil por año",
+  "d": "Hecho a mano",
+  "w": "M+ANUAL",
+  "g": [
+   [
+    "mil",
+    "M"
+   ],
+   [
+    "por año",
+    "ANUAL"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Hecho a mano» es la definición. Mil = M (romano), por año = ANUAL: M + ANUAL = MANUAL."
+ },
+ "TAMAÑO": {
+  "c": "Dimensión: tantalio y aragonés",
+  "d": "Dimensión",
+  "w": "TA+MAÑO",
+  "g": [
+   [
+    "tantalio",
+    "TA"
+   ],
+   [
+    "aragonés",
+    "MAÑO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Dimensión» es la definición. Tantalio = TA, aragonés = MAÑO: TA + MAÑO = TAMAÑO."
+ },
+ "CRISTAL": {
+  "c": "Vidrio: cromo, Islandia y semejante",
+  "d": "Vidrio",
+  "w": "CR+IS+TAL",
+  "g": [
+   [
+    "cromo",
+    "CR"
+   ],
+   [
+    "Islandia",
+    "IS"
+   ],
+   [
+    "semejante",
+    "TAL"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Vidrio» es la definición. Cromo = CR, Islandia = IS (su código), semejante = TAL: CR + IS + TAL = CRISTAL."
+ },
+ "DILEMA": {
+  "c": "Disyuntiva: Alemania, Italia y divisa",
+  "d": "Disyuntiva",
+  "w": "D+I+LEMA",
+  "g": [
+   [
+    "Alemania",
+    "D"
+   ],
+   [
+    "Italia",
+    "I"
+   ],
+   [
+    "divisa",
+    "LEMA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Disyuntiva» es la definición. Alemania = D, Italia = I (sus letras de matrícula), divisa = LEMA: D + I + LEMA = DILEMA."
+ },
+ "TUNEL": {
+  "c": "Galería subterránea: talio que acoge junta",
+  "d": "Galería subterránea",
+  "w": "IN(TL,UNE)",
+  "g": [
+   [
+    "talio",
+    "TL"
+   ],
+   [
+    "junta",
+    "UNE"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Galería subterránea» es la definición. Talio = TL, que acoge junta (UNE, del verbo unir): T(UNE)L = TÚNEL."
+ },
+ "CAVA": {
+  "c": "Espumoso: ahondar sin rey",
+  "d": "Espumoso",
+  "w": "DEL(CAVAR,R)",
+  "g": [
+   [
+    "ahondar",
+    "CAVAR"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Espumoso» es la definición. Ahondar = CAVAR, sin R (rey): CAVA."
+ },
+ "CARIÑOSO": {
+  "c": "Tierno: mimo al suroeste",
+  "d": "Tierno",
+  "w": "CARIÑO+SO",
+  "g": [
+   [
+    "mimo",
+    "CARIÑO"
+   ],
+   [
+    "suroeste",
+    "SO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Tierno» es la definición. Mimo = CARIÑO, al suroeste = SO: CARIÑO + SO = CARIÑOSO."
+ },
+ "REFRESCO": {
+  "c": "Bebida fría: nota y descarado",
+  "d": "Bebida fría",
+  "w": "RE+FRESCO",
+  "g": [
+   [
+    "nota",
+    "RE"
+   ],
+   [
+    "descarado",
+    "FRESCO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Bebida fría» es la definición. Nota = RE, descarado = FRESCO: RE + FRESCO = REFRESCO."
+ },
+ "CEBO": {
+  "c": "Señuelo: jefe ejecutivo que acoge a Bélgica",
+  "d": "Señuelo",
+  "w": "IN(CEO,B)",
+  "g": [
+   [
+    "jefe ejecutivo",
+    "CEO"
+   ],
+   [
+    "Bélgica",
+    "B"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Señuelo» es la definición. Jefe ejecutivo = CEO, que acoge B (Bélgica): CE(B)O = CEBO."
+ },
+ "SACERDOTE": {
+  "c": "Clérigo escandalizado al dar escote",
+  "d": "Clérigo",
+  "w": "ANA(DAR+ESCOTE)",
+  "g": [
+   [
+    "dar",
+    "DAR"
+   ],
+   [
+    "escote",
+    "ESCOTE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Clérigo» es la definición. DAR + ESCOTE, «escandalizado» (revuelto), da SACERDOTE."
+ },
+ "PULSO": {
+  "c": "Firmeza de mano: colocó cincuenta en medio",
+  "d": "Firmeza de mano",
+  "w": "IN(PUSO,L)",
+  "g": [
+   [
+    "colocó",
+    "PUSO"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Firmeza de mano» es la definición. Colocó = PUSO, con L (cincuenta) en medio: PU(L)SO = PULSO."
+ },
+ "MOJADO": {
+  "c": "Calado: humedece la nota",
+  "d": "Calado",
+  "w": "MOJA+DO",
+  "g": [
+   [
+    "humedece",
+    "MOJA"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Calado» es la definición. Humedece = MOJA, nota = DO: MOJA + DO = MOJADO."
+ },
+ "VOLAR": {
+  "c": "Surcar el cielo: cinco, ondulación y rey",
+  "d": "Surcar el cielo",
+  "w": "V+OLA+R",
+  "g": [
+   [
+    "cinco",
+    "V"
+   ],
+   [
+    "ondulación",
+    "OLA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Surcar el cielo» es la definición. Cinco = V, ondulación = OLA, rey = R: V + OLA + R = VOLAR."
+ },
+ "LUCIR": {
+  "c": "Brillar: el diablo sin hierro",
+  "d": "Brillar",
+  "w": "DEL(LUCIFER,FE)",
+  "g": [
+   [
+    "el diablo",
+    "LUCIFER"
+   ],
+   [
+    "hierro",
+    "FE"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Brillar» es la definición. El diablo = LUCIFER, sin FE (hierro): LUCIR."
+ },
+ "PROVOCAR": {
+  "c": "Incitar: desafía al rey",
+  "d": "Incitar",
+  "w": "PROVOCA+R",
+  "g": [
+   [
+    "desafía",
+    "PROVOCA"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Incitar» es la definición. Desafía = PROVOCA, rey = R: PROVOCA + R = PROVOCAR."
+ },
+ "BEBIDO": {
+  "c": "Ebrio: berilio, boro y ausente",
+  "d": "Ebrio",
+  "w": "BE+B+IDO",
+  "g": [
+   [
+    "berilio",
+    "BE"
+   ],
+   [
+    "boro",
+    "B"
+   ],
+   [
+    "ausente",
+    "IDO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Ebrio» es la definición. Berilio = BE, boro = B, ausente = IDO: BE + B + IDO = BEBIDO."
+ },
+ "FIGURA": {
+  "c": "Silueta: furia con un gramo, desatada",
+  "d": "Silueta",
+  "w": "ANA(FURIA+G)",
+  "g": [
+   [
+    "furia",
+    "FURIA"
+   ],
+   [
+    "gramo",
+    "G"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Silueta» es la definición. FURIA + G (un gramo), «desatada», da FIGURA."
+ },
+ "OFENSIVA": {
+  "c": "Ataque: agravio que acoge cuatro",
+  "d": "Ataque",
+  "w": "IN(OFENSA,IV)",
+  "g": [
+   [
+    "agravio",
+    "OFENSA"
+   ],
+   [
+    "cuatro",
+    "IV"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Ataque» es la definición. Agravio = OFENSA, que acoge IV (cuatro en romanos): OFENS(IV)A = OFENSIVA."
+ },
+ "SUSTO": {
+  "c": "Sobresalto: los suyos, tonelada y nada",
+  "d": "Sobresalto",
+  "w": "SUS+T+O",
+  "g": [
+   [
+    "los suyos",
+    "SUS"
+   ],
+   [
+    "tonelada",
+    "T"
+   ],
+   [
+    "nada",
+    "O"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Sobresalto» es la definición. Los suyos = SUS, tonelada = T, nada = O: SUS + T + O = SUSTO."
+ },
+ "DIARIO": {
+  "c": "Cotidiano: fecha y Ebro, por ejemplo",
+  "d": "Cotidiano",
+  "w": "DIA+RIO",
+  "g": [
+   [
+    "fecha",
+    "DIA"
+   ],
+   [
+    "Ebro, por ejemplo",
+    "RIO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Cotidiano» es la definición. Fecha = DÍA, el Ebro, por ejemplo = RÍO: DÍA + RÍO = DIARIO."
+ },
+ "PASADA": {
+  "c": "Anticuada: uva seca, Alemania y Austria",
+  "d": "Anticuada",
+  "w": "PASA+D+A",
+  "g": [
+   [
+    "uva seca",
+    "PASA"
+   ],
+   [
+    "Alemania",
+    "D"
+   ],
+   [
+    "Austria",
+    "A"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Anticuada» es la definición. Uva seca = PASA, Alemania = D, Austria = A (sus letras de matrícula): PASA + D + A = PASADA."
+ },
+ "MERCANCIA": {
+  "c": "Género: compran los espías americanos",
+  "d": "Género",
+  "w": "MERCAN+CIA",
+  "g": [
+   [
+    "compran",
+    "MERCAN"
+   ],
+   [
+    "espías americanos",
+    "CIA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Género» es la definición (los géneros que se venden). Compran = MERCAN (del verbo mercar), los espías americanos = la CIA: MERCAN + CIA = MERCANCÍA."
+ },
+ "VACA": {
+  "c": "Res: hueca sin yodo",
+  "d": "Res",
+  "w": "DEL(VACIA,I)",
+  "g": [
+   [
+    "hueca",
+    "VACIA"
+   ],
+   [
+    "yodo",
+    "I"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Res» es la definición. Hueca = VACÍA, sin I (yodo): VACA."
+ },
+ "DUEÑA": {
+  "c": "Propietaria: añude, chapucera",
+  "d": "Propietaria",
+  "w": "ANA(AÑUDE)",
+  "g": [
+   [
+    "añude",
+    "AÑUDE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Propietaria» es la definición. AÑUDE (de añudar), «chapucera» (revuelta), da DUEÑA."
+ },
+ "ESTAFA": {
+  "c": "Timo: la de aquí con nota",
+  "d": "Timo",
+  "w": "ESTA+FA",
+  "g": [
+   [
+    "la de aquí",
+    "ESTA"
+   ],
+   [
+    "nota",
+    "FA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Timo» es la definición. La de aquí = ESTA, nota = FA: ESTA + FA = ESTAFA."
+ },
+ "REPARAR": {
+  "c": "Arreglar: disponer sin fósforo",
+  "d": "Arreglar",
+  "w": "DEL(PREPARAR,P)",
+  "g": [
+   [
+    "disponer",
+    "PREPARAR"
+   ],
+   [
+    "fósforo",
+    "P"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Arreglar» es la definición. Disponer = PREPARAR, sin P (fósforo): REPARAR."
+ },
+ "CANTINA": {
+  "c": "Bar: entona con indio dentro",
+  "d": "Bar",
+  "w": "IN(CANTA,IN)",
+  "g": [
+   [
+    "entona",
+    "CANTA"
+   ],
+   [
+    "indio",
+    "IN"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Bar» es la definición. Entona = CANTA, con IN (indio) dentro: CANT(IN)A = CANTINA."
+ },
+ "PATO": {
+  "c": "Ánade: pieza de vajilla sin cincuenta",
+  "d": "Ánade",
+  "w": "DEL(PLATO,L)",
+  "g": [
+   [
+    "pieza de vajilla",
+    "PLATO"
+   ],
+   [
+    "cincuenta",
+    "L"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Ánade» es la definición. Pieza de vajilla = PLATO, sin L (cincuenta): PATO."
+ },
+ "EXAMEN": {
+  "c": "Prueba: este, diez y así sea",
+  "d": "Prueba",
+  "w": "E+X+AMEN",
+  "g": [
+   [
+    "este",
+    "E"
+   ],
+   [
+    "diez",
+    "X"
+   ],
+   [
+    "así sea",
+    "AMEN"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Prueba» es la definición. Este = E, diez = X (romano), así sea = AMÉN: E + X + AMÉN = EXAMEN."
+ },
+ "ESCRITURA": {
+  "c": "Documento notarial: ríe con turcas desordenadas",
+  "d": "Documento notarial",
+  "w": "ANA(RIE+TURCAS)",
+  "g": [
+   [
+    "ríe",
+    "RIE"
+   ],
+   [
+    "turcas",
+    "TURCAS"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Documento notarial» es la definición. RÍE + TURCAS, «desordenadas», da ESCRITURA."
+ },
+ "CARRO": {
+  "c": "Del supermercado: costoso con rey dentro",
+  "d": "Del supermercado",
+  "w": "IN(CARO,R)",
+  "g": [
+   [
+    "costoso",
+    "CARO"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Del supermercado» es la definición (el carro de la compra). Costoso = CARO, con R (rey) dentro: CAR(R)O = CARRO."
+ },
+ "NUEZ": {
+  "c": "Fruto seco: Nueva Zelanda acoge a la Unión Europea",
+  "d": "Fruto seco",
+  "w": "IN(NZ,UE)",
+  "g": [
+   [
+    "Nueva Zelanda",
+    "NZ"
+   ],
+   [
+    "Unión Europea",
+    "UE"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Fruto seco» es la definición. NZ (Nueva Zelanda) acoge UE (Unión Europea): N(UE)Z = NUEZ."
+ },
+ "ROMPER": {
+  "c": "Quebrar: parte al rey",
+  "d": "Quebrar",
+  "w": "ROMPE+R",
+  "g": [
+   [
+    "parte",
+    "ROMPE"
+   ],
+   [
+    "rey",
+    "R"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Quebrar» es la definición. Parte = ROMPE, rey = R: ROMPE + R = ROMPER."
+ },
+ "PIERNA": {
+  "c": "Extremidad: base, rey y sodio",
+  "d": "Extremidad",
+  "w": "PIE+R+NA",
+  "g": [
+   [
+    "base",
+    "PIE"
+   ],
+   [
+    "rey",
+    "R"
+   ],
+   [
+    "sodio",
+    "NA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Extremidad» es la definición. Base = PIE, rey = R, sodio = NA: PIE + R + NA = PIERNA."
+ },
+ "DEMOSTRAR": {
+  "c": "Probar: Alemania y enseñar",
+  "d": "Probar",
+  "w": "DE+MOSTRAR",
+  "g": [
+   [
+    "Alemania",
+    "DE"
+   ],
+   [
+    "enseñar",
+    "MOSTRAR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Probar» es la definición. Alemania = DE (su código), enseñar = MOSTRAR: DE + MOSTRAR = DEMOSTRAR."
+ },
+ "CRIADO": {
+  "c": "Sirviente: cachorro con nota",
+  "d": "Sirviente",
+  "w": "CRIA+DO",
+  "g": [
+   [
+    "cachorro",
+    "CRIA"
+   ],
+   [
+    "nota",
+    "DO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Sirviente» es la definición. Cachorro = CRÍA, nota = DO: CRÍA + DO = CRIADO."
+ },
+ "AMARILLO": {
+  "c": "Color del limón: llamar a una luna de Júpiter, con interferencias",
+  "d": "Color del limón",
+  "w": "ANA(LLAMAR+IO)",
+  "g": [
+   [
+    "llamar",
+    "LLAMAR"
+   ],
+   [
+    "luna de Júpiter",
+    "IO"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Color del limón» es la definición. LLAMAR + ÍO (una luna de Júpiter), «con interferencias» (revueltas), da AMARILLO."
+ },
+ "UTILIDAD": {
+  "c": "Provecho: práctico, marcha y quinientos",
+  "d": "Provecho",
+  "w": "UTIL+IDA+D",
+  "g": [
+   [
+    "práctico",
+    "UTIL"
+   ],
+   [
+    "marcha",
+    "IDA"
+   ],
+   [
+    "quinientos",
+    "D"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Provecho» es la definición. Práctico = ÚTIL, marcha = IDA, quinientos = D: ÚTIL + IDA + D = UTILIDAD."
+ },
+ "GRATIS": {
+  "c": "Sin pagar: ceniciento que acoge a Austria",
+  "d": "Sin pagar",
+  "w": "IN(GRIS,AT)",
+  "g": [
+   [
+    "ceniciento",
+    "GRIS"
+   ],
+   [
+    "Austria",
+    "AT"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Sin pagar» es la definición. Ceniciento = GRIS, que acoge AT (Austria): GR(AT)IS = GRATIS."
+ },
+ "BARBILLA": {
+  "c": "Mentón: pelo de la cara que acoge enfermo en inglés",
+  "d": "Mentón",
+  "w": "IN(BARBA,ILL)",
+  "g": [
+   [
+    "pelo de la cara",
+    "BARBA"
+   ],
+   [
+    "enfermo en inglés",
+    "ILL"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Mentón» es la definición. Pelo de la cara = BARBA, que acoge ILL (enfermo, en inglés): BARB(ILL)A = BARBILLA."
+ },
+ "PRADO": {
+  "c": "Museo madrileño: particular sin cuatro",
+  "d": "Museo madrileño",
+  "w": "DEL(PRIVADO,IV)",
+  "g": [
+   [
+    "particular",
+    "PRIVADO"
+   ],
+   [
+    "cuatro",
+    "IV"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Museo madrileño» es la definición (el Prado). Particular = PRIVADO, sin IV (cuatro en romanos): PRADO."
+ },
+ "MANIA": {
+  "c": "Obsesión: hombre en inglés con inteligencia artificial",
+  "d": "Obsesión",
+  "w": "MAN+IA",
+  "g": [
+   [
+    "hombre en inglés",
+    "MAN"
+   ],
+   [
+    "inteligencia artificial",
+    "IA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Obsesión» es la definición. Hombre en inglés = MAN, inteligencia artificial = IA: MAN + IA = MANÍA."
+ },
+ "CRIO": {
+  "c": "Educo a mis hijos: cien y Nilo, por ejemplo",
+  "d": "Educo a mis hijos",
+  "w": "C+RIO",
+  "g": [
+   [
+    "cien",
+    "C"
+   ],
+   [
+    "Nilo, por ejemplo",
+    "RIO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Educo a mis hijos» (yo crío) es la definición. Cien = C, el Nilo, por ejemplo = RÍO: C + RÍO = CRÍO."
+ },
+ "EXPERTO": {
+  "c": "Perito: exporte con descontrol",
+  "d": "Perito",
+  "w": "ANA(EXPORTE)",
+  "g": [
+   [
+    "exporte",
+    "EXPORTE"
+   ]
+  ],
+  "t": "anagrama",
+  "x": "«Perito» es la definición. EXPORTE, «con descontrol», da EXPERTO."
+ },
+ "LEYENDA": {
+  "c": "Mito: la madre de Helena de Troya acoge moneda japonesa",
+  "d": "Mito",
+  "w": "IN(LEDA,YEN)",
+  "g": [
+   [
+    "la madre de Helena de Troya",
+    "LEDA"
+   ],
+   [
+    "moneda japonesa",
+    "YEN"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Mito» es la definición. La madre de Helena de Troya = LEDA, que acoge YEN (moneda japonesa): LE(YEN)DA = LEYENDA."
+ },
+ "FENOMENAL": {
+  "c": "Estupendo: prodigio sin final y aluminio",
+  "d": "Estupendo",
+  "w": "COL(FENOMENO)+AL",
+  "g": [
+   [
+    "prodigio",
+    "FENOMENO"
+   ],
+   [
+    "aluminio",
+    "AL"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Estupendo» es la definición. Prodigio = FENÓMENO, «sin final» = FENOMEN; aluminio = AL: FENOMEN + AL = FENOMENAL."
+ },
+ "ALTEZA": {
+  "c": "Tratamiento real: subida que acoge telurio",
+  "d": "Tratamiento real",
+  "w": "IN(ALZA,TE)",
+  "g": [
+   [
+    "subida",
+    "ALZA"
+   ],
+   [
+    "telurio",
+    "TE"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Tratamiento real» es la definición. Subida = ALZA, que acoge TE (telurio): AL(TE)ZA = ALTEZA."
+ },
+ "TABLA": {
+  "c": "Madero: corte de árboles que acoge boro",
+  "d": "Madero",
+  "w": "IN(TALA,B)",
+  "g": [
+   [
+    "corte de árboles",
+    "TALA"
+   ],
+   [
+    "boro",
+    "B"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Madero» es la definición. Corte de árboles = TALA, que acoge B (boro): TA(B)LA = TABLA."
+ },
+ "ENCARGO": {
+  "c": "Pedido: este, norte y puesto",
+  "d": "Pedido",
+  "w": "E+N+CARGO",
+  "g": [
+   [
+    "este",
+    "E"
+   ],
+   [
+    "norte",
+    "N"
+   ],
+   [
+    "puesto",
+    "CARGO"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Pedido» es la definición. Este = E, norte = N, puesto = CARGO: E + N + CARGO = ENCARGO."
+ },
+ "PENDIENTE": {
+  "c": "Arete: vendedor sin Alemania",
+  "d": "Arete",
+  "w": "DEL(DEPENDIENTE,DE)",
+  "g": [
+   [
+    "vendedor",
+    "DEPENDIENTE"
+   ],
+   [
+    "Alemania",
+    "DE"
+   ]
+  ],
+  "t": "resta",
+  "x": "«Arete» es la definición. Vendedor = DEPENDIENTE, sin DE (Alemania): PENDIENTE."
+ },
+ "RELATO": {
+  "c": "Cuento: desafío que encierra lantano",
+  "d": "Cuento",
+  "w": "IN(RETO,LA)",
+  "g": [
+   [
+    "desafío",
+    "RETO"
+   ],
+   [
+    "lantano",
+    "LA"
+   ]
+  ],
+  "t": "contenedor",
+  "x": "«Cuento» es la definición. Desafío = RETO, que encierra LA (lantano): RE(LA)TO = RELATO."
+ },
+ "JUNGLA": {
+  "c": "Selva: psiquiatra suizo y nota",
+  "d": "Selva",
+  "w": "JUNG+LA",
+  "g": [
+   [
+    "psiquiatra suizo",
+    "JUNG"
+   ],
+   [
+    "nota",
+    "LA"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Selva» es la definición. Psiquiatra suizo = JUNG (Carl Gustav), nota = LA: JUNG + LA = JUNGLA."
+ },
+ "VANO": {
+  "c": "Inútil: furgoneta y oxígeno",
+  "d": "Inútil",
+  "w": "VAN+O",
+  "g": [
+   [
+    "furgoneta",
+    "VAN"
+   ],
+   [
+    "oxígeno",
+    "O"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Inútil» es la definición. Furgoneta = VAN, oxígeno = O: VAN + O = VANO."
+ },
+ "NADAR": {
+  "c": "Bracear: sodio que conceder",
+  "d": "Bracear",
+  "w": "NA+DAR",
+  "g": [
+   [
+    "sodio",
+    "NA"
+   ],
+   [
+    "conceder",
+    "DAR"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Bracear» es la definición. Sodio = NA, conceder = DAR: NA + DAR = NADAR."
+ },
+ "SAQUE": {
+  "c": "Inicio del partido: sociedad anónima con pronombre relativo",
+  "d": "Inicio del partido",
+  "w": "SA+QUE",
+  "g": [
+   [
+    "sociedad anónima",
+    "SA"
+   ],
+   [
+    "pronombre relativo",
+    "QUE"
+   ]
+  ],
+  "t": "charada",
+  "x": "«Inicio del partido» es la definición. Sociedad anónima = S.A., pronombre relativo = QUE: SA + QUE = SAQUE."
+ }
+}

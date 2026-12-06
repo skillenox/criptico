@@ -1,0 +1,1004 @@
+{
+ "COCO": {
+  "c": "Fruto tropical que asoma si el arroz está poco cocido",
+  "d": [
+   "Fruto tropical"
+  ],
+  "i": [
+   "que asoma"
+  ],
+  "f": [
+   "poco cocido"
+  ],
+  "v": {
+   "src": "poco cocido"
+  },
+  "x": "COCO se esconde en las letras seguidas de POCO COCIDO; «que asoma» avisa de la ocultación.",
+  "antes": "Fruto tropical poco cocido, por dentro"
+ },
+ "RANGO": {
+  "c": "Categoría que sale de un grano molido",
+  "d": [
+   "Categoría"
+  ],
+  "i": [
+   "sale de",
+   "molido"
+  ],
+  "f": [
+   "grano"
+  ],
+  "v": {
+   "src": "grano"
+  },
+  "x": "Las letras de GRANO, revueltas, dan RANGO.",
+  "antes": "Categoría de un grano molido"
+ },
+ "POSTRE": {
+  "c": "Poste que esconde una erre para el final de la comida",
+  "d": [
+   "final de la comida"
+  ],
+  "i": [
+   "que esconde"
+  ],
+  "f": [
+   "Poste",
+   "erre"
+  ],
+  "v": {
+   "outer": "poste",
+   "inner": "r",
+   "at": 4
+  },
+  "x": "POSTE mete una R tras la cuarta letra: POST + R + E = POSTRE.",
+  "antes": "Poste que encierra una erre para el final de la comida"
+ },
+ "MARCO": {
+  "c": "Moldura armada con océano y cobalto",
+  "d": [
+   "Moldura"
+  ],
+  "i": [
+   "armada",
+   "con"
+  ],
+  "f": [
+   "océano",
+   "cobalto"
+  ],
+  "v": {
+   "parts": [
+    "mar",
+    "co"
+   ]
+  },
+  "x": "MAR (océano) más CO (símbolo del cobalto) forman MARCO.",
+  "antes": "Moldura de océano con cobalto"
+ },
+ "REY": {
+  "c": "Monarca oculto en el carey del arrecife",
+  "d": [
+   "Monarca"
+  ],
+  "i": [
+   "oculto en"
+  ],
+  "f": [
+   "carey"
+  ],
+  "v": {
+   "src": "carey"
+  },
+  "x": "REY se esconde en las letras de caREY.",
+  "antes": "Monarca escondido en padre y madre"
+ },
+ "PEREZA": {
+  "c": "Una pe que reza da flojera",
+  "d": [
+   "flojera"
+  ],
+  "i": [],
+  "f": [
+   "pe",
+   "reza"
+  ],
+  "v": {
+   "parts": [
+    "pe",
+    "reza"
+   ]
+  },
+  "x": "PE + REZA se unen para formar PEREZA, que es flojera.",
+  "antes": "Vagancia de la pe que ora"
+ },
+ "RED": {
+  "c": "Malla del pescador conectada a internet",
+  "d": [
+   "Malla del pescador",
+   "conectada a internet"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "RED es doble definición: malla del pescador y conexión a internet.",
+  "antes": "Trampa del pescador conectada a internet"
+ },
+ "MARTES": {
+  "c": "Día que suma océano e infusiones",
+  "d": [
+   "Día"
+  ],
+  "i": [
+   "suma"
+  ],
+  "f": [
+   "océano",
+   "infusiones"
+  ],
+  "v": {
+   "parts": [
+    "mar",
+    "tes"
+   ]
+  },
+  "x": "MARTES = MAR (océano) + TES (tés, infusiones).",
+  "antes": "Día de océano e infusiones"
+ },
+ "ARENA": {
+  "c": "Granos de playa: superficie que encierra una ene",
+  "d": [
+   "Granos de playa"
+  ],
+  "i": [
+   "que encierra"
+  ],
+  "f": [
+   "superficie",
+   "ene"
+  ],
+  "v": {
+   "outer": "area",
+   "inner": "n",
+   "at": 3
+  },
+  "x": "ARENA se forma al insertar N (ene) en AREA (superficie).",
+  "antes": "Granos de playa en una superficie que encierra una ene"
+ },
+ "CARRO": {
+  "c": "Vehículo caro que guarda una erre",
+  "d": [
+   "Vehículo"
+  ],
+  "i": [
+   "que guarda"
+  ],
+  "f": [
+   "caro",
+   "erre"
+  ],
+  "v": {
+   "outer": "caro",
+   "inner": "r",
+   "at": 2
+  },
+  "x": "CARO contiene una R en la posición 2: CA + R + RO = CARRO.",
+  "antes": "Carreta costosa que guarda una erre"
+ },
+ "CALAMAR": {
+  "c": "Cefalópodo hecho de una pequeña bahía y el océano",
+  "d": [
+   "Cefalópodo"
+  ],
+  "i": [
+   "hecho de"
+  ],
+  "f": [
+   "pequeña bahía",
+   "océano"
+  ],
+  "v": {
+   "parts": [
+    "cala",
+    "mar"
+   ]
+  },
+  "x": "Una pequeña bahía es una CALA y el océano es el MAR: CALA + MAR = CALAMAR.",
+  "antes": "Pequeña bahía junto al océano para un cefalópodo"
+ },
+ "ESTELA": {
+  "c": "Huella de una nave hecha de es y tejido",
+  "d": [
+   "Huella de una nave"
+  ],
+  "i": [
+   "hecha de"
+  ],
+  "f": [
+   "es",
+   "tejido"
+  ],
+  "v": {
+   "parts": [
+    "es",
+    "tela"
+   ]
+  },
+  "x": "ES + TELA (tejido) = ESTELA, la huella que deja una nave al pasar.",
+  "antes": "El rastro del barco es tejido"
+ },
+ "SAETA": {
+  "c": "Flecha que aparece cuando las ateas vuelven",
+  "d": [
+   "Flecha"
+  ],
+  "i": [
+   "vuelven"
+  ],
+  "f": [
+   "ateas"
+  ],
+  "v": {
+   "src": "ateas",
+   "oculto": false
+  },
+  "x": "ATEAS leída al revés da SAETA, que es una flecha.",
+  "antes": "Flecha de unas descreídas que vuelven"
+ },
+ "PASTO": {
+  "c": "Hierba en un paso con la t por dentro",
+  "d": [
+   "Hierba"
+  ],
+  "i": [
+   "por dentro"
+  ],
+  "f": [
+   "paso",
+   "t"
+  ],
+  "v": {
+   "outer": "paso",
+   "inner": "t",
+   "at": 3
+  },
+  "x": "En PASO se inserta la T después de la S y se forma PASTO, que es una hierba.",
+  "antes": "Hierba de un paso con té dentro"
+ },
+ "HISTORIA": {
+  "c": "Historial sin la última da un relato",
+  "d": [
+   "relato"
+  ],
+  "i": [
+   "sin la última"
+  ],
+  "f": [
+   "Historial"
+  ],
+  "v": {
+   "src": "historial",
+   "cut": "last"
+  },
+  "x": "A HISTORIAL se le quita la última letra, la L, y queda HISTORIA, que es un relato.",
+  "antes": "Historial sin la última: el pasado"
+ },
+ "PIÑA": {
+  "c": "Fruta tropical y cono del pino",
+  "d": [
+   "Fruta tropical",
+   "cono del pino"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Doble definición: la piña es una fruta tropical y también el cono del pino.",
+  "antes": "Fruta del pino"
+ },
+ "COMEDIA": {
+  "c": "Almuerza el día sin tilde: una obra cómica",
+  "d": [
+   "obra cómica"
+  ],
+  "i": [
+   "sin tilde"
+  ],
+  "f": [
+   "Almuerza",
+   "día"
+  ],
+  "v": {
+   "parts": [
+    "come",
+    "dia"
+   ]
+  },
+  "x": "Charada: ALMUERZA = COME; DÍA sin tilde = DIA. COME + DIA = COMEDIA, que es una obra cómica.",
+  "antes": "Almuerza una jornada: es una obra cómica"
+ },
+ "SACO": {
+  "c": "Bolsa grande de unas ocas que vuelven",
+  "d": [
+   "Bolsa grande"
+  ],
+  "i": [
+   "que vuelven"
+  ],
+  "f": [
+   "ocas"
+  ],
+  "v": {
+   "src": "ocas",
+   "oculto": false
+  },
+  "x": "Reverso: OCAS leído al revés da SACO, una bolsa grande.",
+  "antes": "Bolsa grande de unos gansos que vuelven"
+ },
+ "MENTIRA": {
+  "c": "Embuste que termina en desorden",
+  "d": [
+   "Embuste"
+  ],
+  "i": [
+   "desorden"
+  ],
+  "f": [
+   "termina"
+  ],
+  "v": {
+   "src": "termina"
+  },
+  "x": "Las letras de TERMINA, en desorden, forman MENTIRA: un embuste.",
+  "antes": "Embuste que termina mal"
+ },
+ "MUÑECA": {
+  "c": "Juguete que también es articulación del brazo",
+  "d": [
+   "Juguete",
+   "articulación del brazo"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Doble definición: MUÑECA es un juguete y también la articulación del brazo junto a la mano.",
+  "antes": "Juguete que une la mano y el brazo"
+ },
+ "PIEDAD": {
+  "c": "La edad del número pi da compasión",
+  "d": [
+   "compasión"
+  ],
+  "i": [],
+  "f": [
+   "edad",
+   "pi"
+  ],
+  "v": {
+   "parts": [
+    "pi",
+    "edad"
+   ]
+  },
+  "x": "Charada: PI (el número) + EDAD se pegan y dan PIEDAD, que es compasión.",
+  "antes": "Extremidad y entregad con compasión"
+ },
+ "PALADAR": {
+  "c": "Sentido del gusto de la herramienta que sabe entregar",
+  "d": [
+   "Sentido del gusto"
+  ],
+  "i": [],
+  "f": [
+   "herramienta",
+   "entregar"
+  ],
+  "v": {
+   "parts": [
+    "pala",
+    "dar"
+   ]
+  },
+  "x": "Charada: una PALA es la herramienta y DAR es entregar; PALA + DAR = PALADAR, el sentido del gusto.",
+  "antes": "Sentido del gusto de una herramienta al entregar"
+ },
+ "GRANO": {
+  "c": "Espinilla que también resulta semilla",
+  "d": [
+   "Espinilla",
+   "semilla"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Doble definición: grano es la espinilla que sale en la cara y también la semilla.",
+  "antes": "Semilla en la cara"
+ },
+ "SABLE": {
+  "c": "Espada que sabe guardar la ele por dentro",
+  "d": [
+   "Espada"
+  ],
+  "i": [
+   "por dentro"
+  ],
+  "f": [
+   "sabe",
+   "ele"
+  ],
+  "v": {
+   "outer": "sabe",
+   "inner": "l",
+   "at": 3
+  },
+  "x": "Contenedor: SABE lleva la L (ele) por dentro, delante de la E final, y da SABLE.",
+  "antes": "Espada que conoce la ele por dentro"
+ },
+ "PARED": {
+  "c": "Un padre a la deriva levanta este muro",
+  "d": [
+   "muro"
+  ],
+  "i": [
+   "a la deriva"
+  ],
+  "f": [
+   "padre"
+  ],
+  "v": {
+   "src": "padre"
+  },
+  "x": "Anagrama de PADRE (señalado por «a la deriva»): PADRE → PARED, que es un muro.",
+  "antes": "Muro que forma un padre a la deriva"
+ },
+ "MANGO": {
+  "c": "Fruta que sirve de empuñadura",
+  "d": [
+   "Fruta",
+   "empuñadura"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Doble definición: el mango es una fruta y también la empuñadura de un cuchillo o una espada.",
+  "antes": "Fruta para agarrar el cuchillo"
+ },
+ "FAMA": {
+  "c": "En el sofá más cómodo se esconde la gloria",
+  "d": [
+   "gloria"
+  ],
+  "i": [
+   "esconde"
+  ],
+  "f": [
+   "sofá más"
+  ],
+  "v": {
+   "src": "sofá más"
+  },
+  "x": "Palabra escondida: en «soFÁ MÁS cómodo» se lee FAMA, que es gloria o renombre.",
+  "antes": "Gloria que esconde el sofá más cómodo"
+ },
+ "PASION": {
+  "c": "En ebullición, opinas con ardor",
+  "d": [
+   "ardor"
+  ],
+  "i": [
+   "en ebullición"
+  ],
+  "f": [
+   "opinas"
+  ],
+  "v": {
+   "src": "opinas"
+  },
+  "x": "Anagrama de OPINAS («en ebullición»): OPINAS → PASION, que es ardor.",
+  "antes": "Ardor de lo que opinas en ebullición"
+ },
+ "PECADO": {
+  "c": "Mancha de la piel más una nota es una falta",
+  "d": [
+   "Mancha de la piel",
+   "nota"
+  ],
+  "i": [
+   "más"
+  ],
+  "f": [
+   "Mancha de la piel",
+   "nota"
+  ],
+  "v": {
+   "parts": [
+    "peca",
+    "do"
+   ]
+  },
+  "x": "Charada: una PECA (mancha de la piel) más un DO (nota musical) forman PECADO, una falta.",
+  "antes": "Mancha de la piel con nota: es una falta"
+ },
+ "ARIA": {
+  "c": "Pieza de ópera que suena igual que haría",
+  "d": [
+   "Pieza de ópera"
+  ],
+  "i": [
+   "suena igual que"
+  ],
+  "f": [
+   "haría"
+  ],
+  "v": {
+   "like": "haría"
+  },
+  "x": "Homófono: ARIA suena como «haría», y es una pieza de ópera para una sola voz.",
+  "antes": "Pieza de ópera que se oye como «realizaría»"
+ },
+ "CANTINA": {
+  "c": "Bar con perro en la bañera",
+  "d": [
+   "Bar"
+  ],
+  "i": [
+   "con"
+  ],
+  "f": [
+   "perro",
+   "bañera"
+  ],
+  "v": {
+   "parts": [
+    "can",
+    "tina"
+   ]
+  },
+  "x": "CAN es perro y TINA es bañera; con la definición Bar al inicio se arma CANTINA.",
+  "antes": "Bar del perro con bañera"
+ },
+ "MARGEN": {
+  "c": "Borde del océano con unidad de herencia",
+  "d": [
+   "Borde"
+  ],
+  "i": [
+   "con"
+  ],
+  "f": [
+   "océano",
+   "unidad de herencia"
+  ],
+  "v": {
+   "parts": [
+    "mar",
+    "gen"
+   ]
+  },
+  "x": "MAR es océano y GEN es unidad de herencia; Borde define MARGEN.",
+  "antes": "Borde del océano con herencia genética"
+ },
+ "ESCALA": {
+  "c": "Parada del avión o sucesión de notas",
+  "d": [
+   "Parada del avión",
+   "sucesión de notas"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "ESCALA es la parada del avión y también la sucesión de notas musicales.",
+  "antes": "Parada del avión en la partitura"
+ },
+ "MOSCA": {
+  "c": "Insecto en un café moca que guarda una ese",
+  "d": [
+   "Insecto"
+  ],
+  "i": [
+   "guarda"
+  ],
+  "f": [
+   "moca",
+   "ese"
+  ],
+  "v": {
+   "outer": "moca",
+   "inner": "s",
+   "at": 2
+  },
+  "x": "MOSCA: insecto; MOCA con S insertada tras MO (posición 2).",
+  "antes": "Insecto en un café que guarda una ese"
+ },
+ "TROPA": {
+  "c": "Conjunto de soldados que topa con una erre dentro",
+  "d": [
+   "Conjunto de soldados"
+  ],
+  "i": [
+   "dentro"
+  ],
+  "f": [
+   "topa",
+   "erre"
+  ],
+  "v": {
+   "outer": "topa",
+   "inner": "r",
+   "at": 1
+  },
+  "x": "TROPA: conjunto de soldados; TOPA con R insertada tras T (posición 1).",
+  "antes": "Choca con una erre dentro del ejército"
+ },
+ "FRESA": {
+  "c": "Fruta que también es herramienta dental",
+  "d": [
+   "Fruta",
+   "herramienta dental"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "FRESA: fruta y herramienta dental (fresa del dentista).",
+  "antes": "Fruta que usa el dentista"
+ },
+ "RENTA": {
+  "c": "Alquiler que entra a empujones",
+  "d": [
+   "Alquiler"
+  ],
+  "i": [
+   "a empujones"
+  ],
+  "f": [
+   "entra"
+  ],
+  "v": {
+   "src": "entra"
+  },
+  "x": "Definición: alquiler = RENTA. Indicador: «a empujones» pide desordenar; el material «entra», removido, da RENTA.",
+  "antes": "Entra a empujones el alquiler"
+ },
+ "ARROZ": {
+  "c": "Grano que la zorra trae de vuelta",
+  "d": [
+   "Grano"
+  ],
+  "i": [
+   "trae de vuelta"
+  ],
+  "f": [
+   "zorra"
+  ],
+  "v": {
+   "src": "zorra",
+   "oculto": false
+  },
+  "x": "Definición: grano = ARROZ. «Trae de vuelta» indica leer al revés: ZORRA → ARROZ.",
+  "antes": "Grano que la zorra trae de vuelta"
+ },
+ "RETRATO": {
+  "c": "Nota y acuerdo para una pintura de alguien",
+  "d": [
+   "pintura de alguien"
+  ],
+  "i": [
+   "y"
+  ],
+  "f": [
+   "Nota",
+   "acuerdo"
+  ],
+  "v": {
+   "parts": [
+    "re",
+    "trato"
+   ]
+  },
+  "x": "Charada: «Nota» (re) + «acuerdo» (trato) = RETRATO, que es una pintura de alguien.",
+  "antes": "Nota y acuerdo en una pintura de alguien"
+ },
+ "CAÑA": {
+  "c": "Tallo de planta y vaso de cerveza",
+  "d": [
+   "Tallo de planta",
+   "vaso de cerveza"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Doble definición: CAÑA es el tallo de una planta y también el vaso de cerveza servido en el bar.",
+  "antes": "Cerveza de pescar"
+ },
+ "DAMA": {
+  "c": "La damajuana guarda a la señora",
+  "d": [
+   "señora"
+  ],
+  "i": [
+   "guarda"
+  ],
+  "f": [
+   "damajuana"
+  ],
+  "v": {
+   "src": "damajuana"
+  },
+  "x": "DAMA se esconde al inicio de dama-juana: 'guarda' avisa de la palabra oculta y 'señora' es la definición.",
+  "antes": "Señora que guarda nada más que secretos"
+ },
+ "BANDA": {
+  "c": "Faja del uniforme o grupo de rock",
+  "d": [
+   "Faja del uniforme",
+   "grupo de rock"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Doble definición: la banda que cruza el uniforme y la banda que toca rock.",
+  "antes": "Faja del uniforme que toca rock"
+ },
+ "LLAMA": {
+  "c": "Fuego o camélido andino",
+  "d": [
+   "Fuego",
+   "camélido andino"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Doble definición: llama es el fuego y también el camélido de los Andes.",
+  "antes": "Fuego andino"
+ },
+ "MISA": {
+  "c": "La camisa esconde un oficio religioso",
+  "d": [
+   "oficio religioso"
+  ],
+  "i": [
+   "esconde"
+  ],
+  "f": [
+   "camisa"
+  ],
+  "v": {
+   "src": "camisa"
+  },
+  "x": "MISA está oculta en caMISA; oficio religioso es la definición y esconde indica que hay que mirar dentro de camisa.",
+  "antes": "Oficio religioso que lleva la camisa"
+ },
+ "MILAGRO": {
+  "c": "Un millar y un campo hacen un prodigio",
+  "d": [
+   "prodigio"
+  ],
+  "i": [
+   "hacen"
+  ],
+  "f": [
+   "millar",
+   "campo"
+  ],
+  "v": {
+   "parts": [
+    "mil",
+    "agro"
+   ]
+  },
+  "x": "MILLAR aporta mil y CAMPO aporta agro; mil más agro forma MILAGRO, que es un prodigio. HACEN indica la unión.",
+  "antes": "Un millar y un campo hacen un prodigio"
+ },
+ "ALIANZA": {
+  "c": "Anillo que sella un pacto",
+  "d": [
+   "Anillo",
+   "pacto"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "ALIANZA es tanto anillo como pacto; la pista juega con las dos definiciones.",
+  "antes": "Anillo de pacto"
+ },
+ "CARRERA": {
+  "c": "Estudios universitarios y prueba de velocidad",
+  "d": [
+   "Estudios universitarios",
+   "prueba de velocidad"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "CARRERA es un conjunto de estudios universitarios y también una prueba de velocidad.",
+  "antes": "Estudios universitarios a toda velocidad"
+ },
+ "ORO": {
+  "c": "Metal que, al principio, oculta ricos orfebres",
+  "d": [
+   "Metal"
+  ],
+  "i": [
+   "al principio"
+  ],
+  "f": [
+   "oculta",
+   "ricos",
+   "orfebres"
+  ],
+  "v": {
+   "words": [
+    "oculta",
+    "ricos",
+    "orfebres"
+   ],
+   "pos": "first"
+  },
+  "x": "Metal es la definición. Al principio de oculta, ricos y orfebres tomamos O, R, O y formamos ORO.",
+  "antes": "Metal que oculta, al principio, ricos orfebres"
+ },
+ "CEBO": {
+  "c": "Le dice bonito al pez, pero esconde la carnada",
+  "d": [
+   "carnada"
+  ],
+  "i": [
+   "esconde"
+  ],
+  "f": [
+   "dice bonito"
+  ],
+  "v": {
+   "src": "dice bonito"
+  },
+  "x": "Carnada es la definición. El tramo dice bonito esconde, al unir letras, C-E-B-O: CEBO.",
+  "antes": "Le dice bonito al pez, pero esconde carnada"
+ },
+ "CAMINO": {
+  "c": "Cano con una nota dentro, en la senda",
+  "d": [
+   "senda"
+  ],
+  "i": [
+   "dentro"
+  ],
+  "f": [
+   "Cano",
+   "nota"
+  ],
+  "v": {
+   "outer": "cano",
+   "inner": "mi",
+   "at": 2
+  },
+  "x": "Senda es la definición. La nota MI se introduce dentro de CANO tras la segunda letra: CA+MI+NO = CAMINO.",
+  "antes": "Canoso que alberga una nota en la senda"
+ },
+ "AVES": {
+  "c": "Pájaros que veas revoloteando",
+  "d": [
+   "Pájaros"
+  ],
+  "i": [
+   "revoloteando"
+  ],
+  "f": [
+   "veas"
+  ],
+  "v": {
+   "src": "veas"
+  },
+  "x": "Veas, revoloteando, se reordena en AVES; son pájaros.",
+  "antes": "Pájaros que veas en bandada"
+ },
+ "FLOR": {
+  "c": "Rosa, por ejemplo: inicialmente fragante, linda, olorosa y roja",
+  "d": [
+   "Rosa, por ejemplo"
+  ],
+  "i": [
+   "inicialmente"
+  ],
+  "f": [
+   "fragante",
+   "linda",
+   "olorosa",
+   "roja"
+  ],
+  "v": {
+   "words": [
+    "fragante",
+    "linda",
+    "olorosa",
+    "roja"
+   ],
+   "pos": "first"
+  },
+  "x": "Las iniciales de fragante, linda, olorosa y roja forman FLOR; una rosa es una flor.",
+  "antes": "Rosa, por ejemplo: inicialmente, fragante, linda, olorosa, roja"
+ },
+ "ACTOR": {
+  "c": "Intérprete que va a tocar sin orden",
+  "d": [
+   "Intérprete"
+  ],
+  "i": [
+   "sin orden"
+  ],
+  "f": [
+   "tocar"
+  ],
+  "v": {
+   "src": "tocar"
+  },
+  "x": "ACTOR se obtiene al desordenar TOCAR; la definición es Intérprete.",
+  "antes": "Intérprete que va a tocar sin ritmo"
+ },
+ "NIEGO": {
+  "c": "Digo que no a un genio desequilibrado",
+  "d": [
+   "Digo que no"
+  ],
+  "i": [
+   "desequilibrado"
+  ],
+  "f": [
+   "genio"
+  ],
+  "v": {
+   "src": "genio"
+  },
+  "x": "NIEGO se obtiene al desequilibrar GENIO; la definición es Digo que no.",
+  "antes": "Rechazo a un genio desequilibrado"
+ },
+ "PRESA": {
+  "c": "Víctima del cazador con pesar agitado",
+  "d": [
+   "Víctima del cazador"
+  ],
+  "i": [
+   "agitado"
+  ],
+  "f": [
+   "pesar"
+  ],
+  "v": {
+   "src": "pesar"
+  },
+  "x": "PRESA se obtiene al agitar PESAR; la definición es Víctima del cazador.",
+  "antes": "Pesar agitado para la víctima del cazador"
+ },
+ "INSTANTE": {
+  "c": "Entintas a lo loco y aparece un momento",
+  "d": [
+   "momento"
+  ],
+  "i": [
+   "a lo loco"
+  ],
+  "f": [
+   "Entintas"
+  ],
+  "v": {
+   "src": "entintas"
+  },
+  "x": "Las letras de ENTINTAS, revueltas (a lo loco), forman INSTANTE, que es un momento.",
+  "antes": "Lo intentas a lo loco en un momento"
+ },
+ "ACIDO": {
+  "c": "Caído en desgracia, muy agrio",
+  "d": [
+   "agrio"
+  ],
+  "i": [
+   "en desgracia"
+  ],
+  "f": [
+   "Caído"
+  ],
+  "v": {
+   "src": "caido"
+  },
+  "x": "Reordenando las letras de CAÍDO (en desgracia, sin contar la tilde) sale ÁCIDO, o sea agrio.",
+  "antes": "Caído en desgracia, muy agrio"
+ }
+}

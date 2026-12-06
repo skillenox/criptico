@@ -1,0 +1,66 @@
+# criptico.pako.lol v2: nginx (página + proxy) y API (FastAPI + SQLite) en una red privada.
+services:
+  criptico:
+    image: nginx:alpine
+    container_name: criptico
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/var/cache/nginx, /var/run, /tmp]
+    volumes:
+      - ./web:/usr/share/nginx/html:ro            # editar la página = publicar (sube ?v= en index.html)
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks: [lokicoin-net, criptico-interna]
+    depends_on: [criptico-api]
+
+  criptico-api:
+    build: ./api
+    image: criptico-api
+    container_name: criptico-api
+    restart: unless-stopped
+    user: "1000:1000"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+    pids_limit: 64
+    environment:
+      CRIPTICO_DB: /data/criptico.db
+      CRIPTICO_DATOS: /srv/datos/puzzles.json
+    volumes:
+      - ./data:/data                               # cuentas y progreso (SQLite)
+      - ./api/datos:/srv/datos:ro                  # pistas: tools/construir.py + docker restart criptico-api
+    networks: [criptico-interna, criptico-salida]   # salida solo para validar el inicio con Google (oauth2.googleapis.com)
+
+  # revisa con IA las pistas que envía la comunidad (tools/comunidad.py); la API solo sale a internet para validar el inicio con Google
+  criptico-revisor:
+    image: python:3.13-alpine
+    container_name: criptico-revisor
+    restart: unless-stopped
+    user: "1000:1000"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+    pids_limit: 32
+    working_dir: /srv
+    command: ["python", "-P", "/srv/tools/comunidad.py", "--cada", "120"]
+    environment:
+      CRIPTICO_DB: /data/criptico.db
+      CRIPTICO_ENV_IA: /run/ia.env
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - ./data:/data
+      - ./tools:/srv/tools:ro
+      - ./lexico:/srv/lexico:ro
+      - ./ia.env:/run/ia.env:ro
+    networks: [criptico-salida]
+
+networks:
+  criptico-salida: {}
+  lokicoin-net:
+    external: true
+    name: lokihub-website_lokicoin-net
+  criptico-interna:
+    internal: true

@@ -1,0 +1,151 @@
+/* críptico · Quinta (cinco letras, seis intentos) y doblones.
+   Mismo mundo que el resto: casillas con borde casi negro y sombra sólida; al revelar, el color sube desde abajo
+   como una tinta que llena la casilla (nada gira ni cambia de tamaño). Verde lima = en su lugar,
+   amarillo de indicador = en otro lugar, gris = no está. */
+.qn, .modal-qn { --qn-2: var(--lima); --qn-1: var(--c-ind); --qn-0: var(--gris); }
+/* la casilla cabe a lo ancho y deja sitio al teclado a lo alto */
+.qn { --qn-t: clamp(42px, min(calc((100vw - 56px) / 5), calc((100svh - 470px) / 6)), 62px); }
+.qn-hero { grid-template-columns: 1fr auto; }
+
+.qn-juego { position: relative; display: grid; justify-items: center; gap: 10px; max-width: 520px; margin: 0 auto; }
+.qn-barra { width: calc(var(--qn-t) * 5 + 24px); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.redondo.sm { width: 36px; height: 36px; font: 800 16px var(--sans); }
+
+/* interruptor del modo difícil */
+.qn-dificil { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font: 700 14.5px var(--sans); cursor: pointer; user-select: none; }
+.qn-dificil input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.qn-sw { width: 42px; height: 24px; border-radius: 999px; border: 1px solid var(--borde); background: var(--paper-2); position: relative; transition: background .2s var(--emph); flex: none; }
+.qn-sw::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--ink); transition: transform .25s var(--spring); }
+.qn-dificil input:checked + .qn-sw { background: var(--lima); }
+.qn-dificil input:checked + .qn-sw::after { transform: translateX(18px); background: #15161c; }
+.qn-dificil input:focus-visible + .qn-sw { outline: 2px solid var(--ink); outline-offset: 3px; }
+.qn-dificil.fija { cursor: default; color: var(--ink-3); }
+.qn-dificil.fija .qn-sw { opacity: .6; }
+
+/* el aviso flota sobre la primera fila: no ocupa sitio */
+.qn-aviso { position: absolute; z-index: 5; top: 50px; left: 50%; translate: -50% 0; pointer-events: none; }
+.qn-aviso:empty { visibility: hidden; }
+.qn-aviso:not(:empty) { padding: 6px 14px; border-radius: 999px; border: 1px solid var(--borde); background: var(--paper); box-shadow: var(--sombra-sm);
+  font: 700 14px/1.3 var(--sans); text-align: center; max-width: min(92vw, 420px); }
+.qn-aviso.mal { background: var(--ink); color: var(--bg); }
+.qn-aviso.bien { background: var(--lima); color: #15161c; }
+
+/* tablero */
+.qn-tablero { display: grid; gap: 6px; }
+.qn-fila { display: grid; grid-template-columns: repeat(5, var(--qn-t)); gap: 6px; }
+.qn-t { position: relative; width: var(--qn-t, 46px); aspect-ratio: 1; border-radius: 10px; border: 1.5px solid var(--line-2); background: var(--paper);
+  display: grid; place-items: center; overflow: hidden; transition: border-color .12s, box-shadow .12s; }
+.qn-t b { position: relative; z-index: 1; font: 800 calc(var(--qn-t, 46px) * .48)/1 var(--sans); letter-spacing: 0; color: var(--ink); transition: color .1s calc(var(--d, 0s) + .14s); }
+.qn-fila.activa .qn-t { border-color: var(--line-2); }
+.qn-fila.activa .qn-t.lleno, .qn-t.lleno { border-color: var(--borde); box-shadow: 0 2px 0 var(--borde); }
+/* el color sube desde abajo, casilla por casilla (--d) */
+.qn-f { position: absolute; inset: 0; background: var(--qn-c, transparent); clip-path: inset(100% 0 0 0); transition: clip-path .34s var(--spring) var(--d, 0s); }
+.qn-t.c2 { --qn-c: var(--qn-2); } .qn-t.c1 { --qn-c: var(--qn-1); } .qn-t.c0 { --qn-c: var(--qn-0); }
+.qn-t.rev { border-color: var(--borde); box-shadow: 0 3px 0 var(--borde); transition: box-shadow .2s var(--d, 0s), border-color .2s var(--d, 0s); }
+.qn-t.rev .qn-f { clip-path: inset(0 0 0 0); }
+.qn-t.rev.c2 b, .qn-t.rev.c1 b { color: #15161c; }
+.qn-t.rev.c0 b { color: var(--gris-ink); }
+.qn-ej { grid-template-columns: repeat(5, 46px); margin: 14px 0 6px; }
+.qn-ej .qn-t { width: 46px; }
+.qn-ej .qn-t b { font-size: 22px; }
+
+/* teclado: aquí manda siempre (también en computador), con el color de cada letra */
+.qn .teclado { display: grid; width: min(100%, 520px); }
+.qn-tec { width: 100%; }
+.qn-juego.terminada .qn-tec { display: none; }     /* terminada: el teclado sobra, manda el resultado */
+.qn .tk.q2 { background: var(--qn-2); color: #15161c; border-color: var(--borde); }
+.qn .tk.q1 { background: var(--qn-1); color: #15161c; border-color: var(--borde); }
+.qn .tk.q0 { background: var(--qn-0); color: var(--gris-ink); border-color: transparent; box-shadow: none; }
+@media (pointer: fine) { .qn .tk { height: 52px; } .qn .tk:hover { filter: brightness(.96); } }
+
+/* resultado */
+.qn-fin { width: 100%; }
+.qn-fin:empty { display: none; }
+.qn-res { display: grid; gap: 18px; }
+.qn-res.gano { background: var(--lima-2); }
+.qn-res-cab { display: flex; align-items: start; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.qn-res-cab .h2 { margin: 0; }
+.qn-sol { margin: 4px 0 0; color: var(--ink-2); }
+.qn-sol b { font: 800 1.05em var(--sans); letter-spacing: .06em; color: var(--ink); }
+.qn-premio { border: 1px solid var(--borde); border-radius: 16px; background: var(--paper); box-shadow: var(--sombra-sm); padding: 14px 16px; display: grid; gap: 10px; }
+.qn-premio-cab { display: flex; align-items: center; gap: 10px; }
+.qn-premio-cab b { font: 800 30px/1 var(--sans); font-variant-numeric: tabular-nums; }
+.qn-premio-cab span { color: var(--ink-2); font-weight: 700; }
+.qn-premio ul, .qn-tabla { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.qn-premio li, .qn-tabla li { display: flex; justify-content: space-between; gap: 12px; font-size: 14.5px; color: var(--ink-2); }
+.qn-premio li b, .qn-tabla li b { color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.qn-tabla li small { color: var(--ink-3); margin-left: 4px; }
+.qn-premio .tiny { margin: 0; }
+.qn-sin-cuenta { display: flex; gap: 10px; align-items: center; margin: 0; font-size: 15px; }
+
+/* el doblón: moneda dorada de línea gruesa */
+.doblon { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.qn-saldo .doblon { width: 28px; height: 28px; }
+.qn-premio .doblon, .qn-sin-cuenta .doblon, .stat.dob { gap: 5px; }
+.stat.dob .doblon { width: 18px; height: 18px; color: #15161c; background: #ffc94a; border-radius: 50%; padding: 1px; }
+.qn-barra-d { display: flex; align-items: center; gap: 8px; }
+.qn-saldo { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px 0 5px; border-radius: 999px; border: 1px solid var(--borde);
+  background: var(--paper); box-shadow: var(--sombra-sm); text-decoration: none; color: var(--ink); font: 800 17px var(--sans); font-variant-numeric: tabular-nums; }
+.qn-saldo:active { transform: translateY(3px); box-shadow: none; }
+
+.qn-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
+.qn-stats b { display: block; font: 800 28px/1.1 var(--sans); font-variant-numeric: tabular-nums; }
+.qn-stats b small { font-size: .55em; }
+.qn-stats span { font-size: 12.5px; color: var(--ink-3); font-weight: 700; }
+.qn-dist { display: grid; gap: 5px; }
+.qn-dist-f { display: grid; grid-template-columns: 14px 1fr; gap: 8px; align-items: center; font: 700 13px var(--sans); font-variant-numeric: tabular-nums; }
+.qn-dist-f i { display: flex; justify-content: flex-end; min-width: 28px; width: calc(28px + (100% - 28px) * var(--p) * var(--q, 1)); height: 22px; border-radius: 6px;
+  background: var(--gris); font-style: normal; padding: 0 8px; align-items: center; }
+.qn-dist-f i.hoy { background: var(--lima); color: #15161c; border: 1px solid var(--borde); }
+.qn-res-pie { display: grid; gap: 12px; }
+.qn-res-pie .tiny { margin: 0; }
+.qn-res-pie .tiny b { font-variant-numeric: tabular-nums; color: var(--ink); }
+
+/* archivo */
+.qn-archivo { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.qn-dia { display: grid; gap: 2px; padding: 14px 16px; text-decoration: none; color: var(--ink); }
+.qn-dia small { color: var(--ink-3); }
+.qn-dia span { margin-top: 6px; font-size: 13.5px; font-weight: 700; color: var(--ink-2); }
+.qn-dia.ganada { background: var(--lima-2); }
+.qn-dia:active { transform: translateY(3px); box-shadow: none; }
+
+/* doblones */
+.qn-dob { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.qn-dob .h2 { margin: 0 0 12px; }
+.qn-dob-saldo { display: flex; align-items: center; gap: 18px; }
+.qn-dob-moneda .doblon { width: 72px; height: 72px; color: #15161c; background: #ffc94a; border-radius: 50%; border: 1px solid var(--borde); padding: 6px; box-shadow: var(--sombra); stroke-width: 1.5; }
+.qn-dob-n { display: block; font: 800 48px/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.qn-dob-saldo span { color: var(--ink-2); font-weight: 700; }
+.qn-dob-como { grid-row: span 2; display: grid; gap: 14px; align-content: start; }
+.qn-dob-como .btn { justify-self: start; }
+.qn-dob-pronto { background: var(--lima-2); }
+.qn-dob-pronto p { margin: 0; color: var(--ink-2); }
+.qn-dob-movs { grid-column: 1 / -1; }
+.qn-dob-vacio { display: grid; justify-items: center; gap: 12px; text-align: center; }
+.qn-dob-vacio .doblon { width: 64px; height: 64px; color: #15161c; background: #ffc94a; border-radius: 50%; border: 1px solid var(--borde); padding: 6px; box-shadow: var(--sombra); }
+
+/* icono del modo en Modos: una fila del tablero */
+.qn-ico { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; width: 56px; align-self: center; grid-row: span 2; }
+.qn-ico i { aspect-ratio: 1; border-radius: 3px; border: 1px solid var(--borde); }
+.qn-ico .c2 { background: var(--lima); } .qn-ico .c1 { background: var(--c-ind); } .qn-ico .c0 { background: var(--gris); }
+.modo.estrella .qn-ico { width: 80px; grid-row: 1 / 3; grid-column: 1; }
+.modo .modo-cm { grid-row: span 2; }
+.mini-dob { text-decoration: none; color: inherit; }
+.mini-dob .doblon { width: 24px; height: 24px; padding: 1px; box-shadow: none; }
+
+/* ventana: cómo se juega */
+.qn-tuto p { margin: 10px 0 0; color: var(--ink-2); }
+.qn-tuto .tiny { margin: 0; }
+.qn-tuto .h2 { margin: 0 0 4px; padding-right: 44px; }
+
+@media (max-width: 760px) {
+  .qn-hero { grid-template-columns: 1fr; margin-bottom: 10px; }
+  .qn-hero .btn { justify-self: start; }
+  .qn-dob { grid-template-columns: 1fr; }
+  .qn-dob-como { grid-row: auto; }
+  .qn-stats b { font-size: 24px; }
+  .modo .qn-ico { width: 48px; }
+  .modo.estrella .qn-ico { width: 60px; }
+}
+@media (max-width: 380px) { .qn-ej { grid-template-columns: repeat(5, 40px); } .qn-ej .qn-t { width: 40px; } }
+@media (prefers-reduced-motion: reduce) { .qn-f, .qn-t b, .qn-t.rev { transition: none; } }

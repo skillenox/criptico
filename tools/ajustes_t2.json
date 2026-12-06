@@ -1,0 +1,133 @@
+{
+ "COCO": {
+  "c": "Fruto tropical que asoma si el arroz está poco cocido",
+  "d": [
+   "Fruto tropical"
+  ],
+  "i": [
+   "que asoma"
+  ],
+  "f": [
+   "poco cocido"
+  ],
+  "v": {
+   "src": "poco cocido"
+  },
+  "x": "COCO se esconde en las letras seguidas de POCO COCIDO; «que asoma» avisa de la ocultación.",
+  "antes": "Fruto tropical poco cocido, por dentro"
+ },
+ "REY": {
+  "c": "Monarca oculto en el carey del arrecife",
+  "d": [
+   "Monarca"
+  ],
+  "i": [
+   "oculto en"
+  ],
+  "f": [
+   "carey"
+  ],
+  "v": {
+   "src": "carey"
+  },
+  "x": "REY se esconde en las letras de caREY.",
+  "antes": "Monarca escondido en padre y madre"
+ },
+ "PEREZA": {
+  "c": "Una pe que reza da flojera",
+  "d": [
+   "flojera"
+  ],
+  "i": [],
+  "f": [
+   "pe",
+   "reza"
+  ],
+  "v": {
+   "parts": [
+    "pe",
+    "reza"
+   ]
+  },
+  "x": "PE + REZA se unen para formar PEREZA, que es flojera.",
+  "antes": "Vagancia de la pe que ora"
+ },
+ "SAETA": {
+  "c": "Flecha que aparece cuando las ateas vuelven",
+  "d": [
+   "Flecha"
+  ],
+  "i": [
+   "vuelven"
+  ],
+  "f": [
+   "ateas"
+  ],
+  "v": {
+   "src": "ateas",
+   "oculto": false
+  },
+  "x": "ATEAS leída al revés da SAETA, que es una flecha.",
+  "antes": "Flecha de unas descreídas que vuelven"
+ },
+ "PIÑA": {
+  "c": "Fruta tropical y cono del pino",
+  "d": [
+   "Fruta tropical",
+   "cono del pino"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Doble definición: la piña es una fruta tropical y también el cono del pino.",
+  "antes": "Fruta del pino"
+ },
+ "PIEDAD": {
+  "c": "La edad del número pi da compasión",
+  "d": [
+   "compasión"
+  ],
+  "i": [],
+  "f": [
+   "edad",
+   "pi"
+  ],
+  "v": {
+   "parts": [
+    "pi",
+    "edad"
+   ]
+  },
+  "x": "Charada: PI (el número) + EDAD se pegan y dan PIEDAD, que es compasión.",
+  "antes": "Extremidad y entregad con compasión"
+ },
+ "ARIA": {
+  "c": "Pieza de ópera que suena igual que haría",
+  "d": [
+   "Pieza de ópera"
+  ],
+  "i": [
+   "suena igual que"
+  ],
+  "f": [
+   "haría"
+  ],
+  "v": {
+   "like": "haría"
+  },
+  "x": "Homófono: ARIA suena como «haría», y es una pieza de ópera para una sola voz.",
+  "antes": "Pieza de ópera que se oye como «realizaría»"
+ },
+ "CAÑA": {
+  "c": "Tallo de azúcar y vara de pescar",
+  "d": [
+   "Tallo de azúcar",
+   "vara de pescar"
+  ],
+  "i": [],
+  "f": [],
+  "v": {},
+  "x": "Dos definiciones de la misma palabra: la caña de azúcar y la caña de pescar.",
+  "antes": "Cerveza de pescar"
+ }
+}
